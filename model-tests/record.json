@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 49,
-  "issued_at": "2026-11-28T05:10:24Z",
+  "sequence": 50,
+  "issued_at": "2026-11-29T12:51:13Z",
   "results": [
     {
       "agent": "claude",
@@ -936,61 +936,6 @@
       "agent": "claude",
       "agent_name": "Claude Code",
       "agent_version": "2.1.332",
-      "model": "inkling-2-mini",
-      "model_revision": "inkling-2-mini-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-11-26T13:18:43Z",
-      "run": 45827509315,
-      "request_ids": [
-        "req_01m8c0476yek68js6gas7n2fb4",
-        "req_01m8c048pnek2t663hvf66dtbs"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "codex",
-      "agent_name": "Codex",
-      "agent_version": "0.172.0",
-      "model": "inkling-2-mini",
-      "model_revision": "inkling-2-mini-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-11-26T13:18:45Z",
-      "run": 45827509315,
-      "request_ids": [
-        "req_01m8c04a4je0bs913m8ds6tgxf",
-        "req_01m8c04avke4hs7qxawcme5nx8"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "opencode",
-      "agent_name": "OpenCode",
-      "agent_version": "2.4.2",
-      "model": "inkling-2-mini",
-      "model_revision": "inkling-2-mini-1",
-      "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-11-26T22:50:10Z",
-      "run": 45906082133,
-      "request_ids": [
-        "req_01m8d0tmdgejqvqwt28hzw4pvm",
-        "req_01m8d0tmfzev28jcd0kccqdb9b",
-        "req_01m8d0tmn0ezja3yasm5ctwpbj"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "claude",
-      "agent_name": "Claude Code",
-      "agent_version": "2.1.332",
       "model": "kimi-k3",
       "model_revision": "kimi-k3-1",
       "pool": "certified",
@@ -1228,16 +1173,16 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "context_length_exceeded",
-      "tested_at": "2026-11-27T23:03:30Z",
-      "run": 46080099160,
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-11-29T12:44:58Z",
+      "run": 46263742118,
       "request_ids": [
-        "req_01m8fkzadce5d9x2z334ken65f",
-        "req_01m8fkzagne0bs5sf0s8h1jr4v",
-        "req_01m8fkzak3ezcrjkvexp9bv304",
-        "req_01m8fkzab7ehssnq78962h0a7z"
+        "req_01m8knc5e0e1xv1ygneys7c8h4",
+        "req_01m8knc5jge509kjkk4z3sr215",
+        "req_01m8knc5qdevytaxcr4ymn42yv",
+        "req_01m8knc5aretrsjehmzhrwe76b"
       ],
       "measured_on": "linux"
     },
@@ -1582,6 +1527,24 @@
       "run": 46080099160,
       "request_ids": [
         "req_01m8fmaeaweezr8he6y9j95121"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.332",
+      "model": "qwen3.6-35b-a3b",
+      "model_revision": "qwen3.6-35b-a3b-345d467b",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-11-29T12:49:20Z",
+      "run": 46263742118,
+      "request_ids": [
+        "req_01m8knkqepe47b5khs7e5719wg",
+        "req_01m8knm9njer7bx9nng2shxg4e"
       ],
       "measured_on": "linux"
     },
