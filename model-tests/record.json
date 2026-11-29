@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 55,
-  "issued_at": "2026-11-29T21:17:19Z",
+  "sequence": 56,
+  "issued_at": "2026-11-29T22:02:41Z",
   "results": [
     {
       "agent": "claude",
@@ -735,17 +735,15 @@
       "model": "gpt-oss-20b",
       "model_revision": "gpt-oss-20b-6cee5e81",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-29T21:00:58Z",
-      "run": 46309322249,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-11-29T21:59:19Z",
+      "run": 46314931778,
       "request_ids": [
-        "req_01m8mhqszeeyrt1g7et3jrhf8m",
-        "req_01m8mhqsvneghrxqp24erjmczd",
-        "req_01m8mhrqkaewhrmjv886wej2j9",
-        "req_01m8mhrrq6esv97vt9n903wdfh",
-        "req_01m8mhrsxregt82w0ctp0tt678"
+        "req_01m8mn2n6hef2am99w99bs37wp",
+        "req_01m8mn2n71efdr0wk7r8ez2abp",
+        "req_01m8mn2r36ejz8v238sfnsmspq"
       ],
       "measured_on": "linux"
     },
@@ -1088,17 +1086,13 @@
       "pool": "certified",
       "result": "fail",
       "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-29T21:06:35Z",
-      "run": 46309322249,
+      "gateway_code": "context_length_exceeded",
+      "tested_at": "2026-11-29T22:00:12Z",
+      "run": 46314931778,
       "request_ids": [
-        "req_01m8mhvc4he91rrmc4ynwawjmb",
-        "req_01m8mhvc6nest97mejgxc86p5c",
-        "req_01m8mhvc77eywthb48jhbsea53",
-        "req_01m8mhw9veeh0t23w0g756ts46",
-        "req_01m8mhx7j6e1wbv73s81defd0q",
-        "req_01m8mhy557e8bbsfmggx7sw99r",
-        "req_01m8mhyn29ek5vekefz45zvbd2"
+        "req_01m8mn4pf0ewatqzjpnh1ayamj",
+        "req_01m8mn4pjtenergw82yk8fsr31",
+        "req_01m8mn59n8eq0as99vgqd8peek"
       ],
       "measured_on": "linux"
     },
@@ -1144,19 +1138,15 @@
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-29T21:08:27Z",
-      "run": 46309322249,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-11-29T22:00:35Z",
+      "run": 46314931778,
       "request_ids": [
-        "req_01m8mj358zewfbz79e1ntznw3z",
-        "req_01m8mj35aweaq9w3ynhrbeydgz",
-        "req_01m8mj35cmek2tsaeyscgqjje6",
-        "req_01m8mj4303e4kbfx2rqhc4rpkz",
-        "req_01m8mj50mkehpbnthprjbe21ck",
-        "req_01m8mj5yahe12s6p06wgv390ae",
-        "req_01m8mj69e6emm8rd54dva95966"
+        "req_01m8mn5b4jeq5a4datktp4ebwq",
+        "req_01m8mn5b80ecyafqdw8qsqnb3a",
+        "req_01m8mn5r97e8etram0c3bysty4"
       ],
       "measured_on": "linux"
     },
@@ -1373,19 +1363,13 @@
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-29T21:13:08Z",
-      "run": 46309322249,
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-11-29T22:01:38Z",
+      "run": 46314931778,
       "request_ids": [
-        "req_01m8mjbpjwe49vpx6ea790d2v7",
-        "req_01m8mjbpn5e76thf0j9c5sy17d",
-        "req_01m8mjbpqpev2axqdxwj8asqzv",
-        "req_01m8mjcma7e0t9zr9nyd0h1j53",
-        "req_01m8mjdhz0e0bt1qejpp34cnbw",
-        "req_01m8mjefkhejnsfdf5z8mweq88",
-        "req_01m8mjexgge92bcn4k10dtat9z"
+        "req_01m8mn6hpxebg8b9fvx8t3g77c"
       ],
       "measured_on": "linux"
     },
@@ -1540,19 +1524,14 @@
       "model": "qwen3.5-9b",
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-29T21:15:47Z",
-      "run": 46309322249,
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-11-29T22:02:24Z",
+      "run": 46314931778,
       "request_ids": [
-        "req_01m8mjgjj1e138vmepkwe1fw9w",
-        "req_01m8mjgjkqeb1sqmqvznw3f7fp",
-        "req_01m8mjgjmrehzs455jkjbcc1s7",
-        "req_01m8mjhg9aejcb1qms4c4s6w8y",
-        "req_01m8mjjdxyee4ts7kp564x3gwp",
-        "req_01m8mjkbhpe6ja68my9mhn1qyj",
-        "req_01m8mjkq1mesf8hv4fp36cbkx7"
+        "req_01m8mn7yypex5an01heebkxyyn",
+        "req_01m8mn7z5de92rsmpkxd2y3gww"
       ],
       "measured_on": "linux"
     },
@@ -1765,15 +1744,13 @@
       "pool": "certified",
       "result": "fail",
       "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-29T21:17:19Z",
-      "run": 46309322249,
+      "gateway_code": "context_length_exceeded",
+      "tested_at": "2026-11-29T22:02:41Z",
+      "run": 46314931778,
       "request_ids": [
-        "req_01m8mjpr81e9v9kd8fjz5x8xc4",
-        "req_01m8mjpraae5rrp6xdp92ykwyh",
-        "req_01m8mjprake2bskdyt19bvne2z",
-        "req_01m8mjprdte5j8p58hjb68zsr5",
-        "req_01m8mjprkze57rtn10v7gkfbc7"
+        "req_01m8mn9ccye8srxrpvnwqcmqp6",
+        "req_01m8mn9cjnekkrm8xmqxgfnncm",
+        "req_01m8mn9cqbeszv4p6xxmgmh6wp"
       ],
       "measured_on": "linux"
     }
