@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 51,
-  "issued_at": "2026-11-29T13:04:55Z",
+  "sequence": 52,
+  "issued_at": "2026-11-29T16:07:20Z",
   "results": [
     {
       "agent": "claude",
@@ -1083,15 +1083,13 @@
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "fail",
+      "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-11-26T22:50:21Z",
-      "run": 45906082133,
+      "tested_at": "2026-11-29T16:02:58Z",
+      "run": 46281260304,
       "request_ids": [
-        "req_01m8d0tzmae2nv3cj7ffnx6t5e",
-        "req_01m8d0tzpmejjt5h9enhepy1dj",
-        "req_01m8d0tzr8eq98g6r078rb7jjy"
+        "req_01m8m0fgh1e5z87y9bhnkr5dfd"
       ],
       "measured_on": "linux"
     },
@@ -1173,16 +1171,16 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-11-29T12:44:58Z",
-      "run": 46263742118,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "context_length_exceeded",
+      "tested_at": "2026-11-29T16:03:15Z",
+      "run": 46281260304,
       "request_ids": [
-        "req_01m8knc5e0e1xv1ygneys7c8h4",
-        "req_01m8knc5jge509kjkk4z3sr215",
-        "req_01m8knc5qdevytaxcr4ymn42yv",
-        "req_01m8knc5aretrsjehmzhrwe76b"
+        "req_01m8m0q7vmee2sr95nqhj2ejtm",
+        "req_01m8m0q80aehk93dt2029mfq59",
+        "req_01m8m0q85ce2gvyg36pf6a9qrn",
+        "req_01m8m0q7qzex7tgt9mwgvc6kew"
       ],
       "measured_on": "linux"
     },
@@ -1299,13 +1297,20 @@
       "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "fail",
+      "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-11-27T23:04:03Z",
-      "run": 46080099160,
+      "tested_at": "2026-11-29T16:07:18Z",
+      "run": 46281260304,
       "request_ids": [
-        "req_01m8fkzvape89ser5krnqda6gp"
+        "req_01m8m0qqtye0eajmwg3v85pcpv",
+        "req_01m8m0s7x9epsbjctnb4qbvp93",
+        "req_01m8m0sqb1e78byt7x9g5qbd0x",
+        "req_01m8m0t4jfehtafjqwhr60wk00",
+        "req_01m8m0thb2e299fv2wwyndrdyn",
+        "req_01m8m0tykeeayaq63vefyb8wa0",
+        "req_01m8m0vad5ep588ewreqa2ct3c",
+        "req_01m8m0vvmse2hs0xczrdfcnyf0"
       ],
       "measured_on": "linux"
     },
