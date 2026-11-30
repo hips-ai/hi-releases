@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 62,
-  "issued_at": "2026-11-30T04:59:51Z",
+  "sequence": 63,
+  "issued_at": "2026-11-30T05:58:31Z",
   "results": [
     {
       "agent": "claude",
@@ -1351,17 +1351,14 @@
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-30T04:59:05Z",
-      "run": 46356436456,
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-11-30T05:58:30Z",
+      "run": 46362945233,
       "request_ids": [
-        "req_01m8nd2zj5enzb4y3et8n6gpaf",
-        "req_01m8nd2zmcevjttq885qsernhw",
-        "req_01m8nd2zp1e5wrgmwjpcxxr9pv",
-        "req_01m8nd3x92ehpr3f7sdmsehbgv",
-        "req_01m8nd43k9ec5sw4akzk0n12n3"
+        "req_01m8ngfpvker4tdhcjkeznm3d5",
+        "req_01m8ngfpyve1tb1q6h694dyv7s"
       ],
       "measured_on": "linux"
     },
