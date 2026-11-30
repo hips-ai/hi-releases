@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 73,
-  "issued_at": "2026-11-30T15:58:31Z",
+  "sequence": 74,
+  "issued_at": "2026-11-30T16:33:35Z",
   "results": [
     {
       "agent": "claude",
@@ -1733,17 +1733,11 @@
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
       "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-11-30T15:58:31Z",
-      "run": 46456111028,
-      "request_ids": [
-        "req_01m8pjvqf1enha389rd3s3v71a",
-        "req_01m8pjvqpmean9ndqnjjekrvnw",
-        "req_01m8pjvqq4ej8tgtt9sf8nsbdp",
-        "req_01m8pjvr21ex9vp3s7tmm6q08c",
-        "req_01m8pjvr77ekqbbqyyecagh7yp"
-      ],
+      "reason": "timeout",
+      "gateway_code": null,
+      "tested_at": "2026-11-30T16:33:35Z",
+      "run": 46462257739,
+      "request_ids": [],
       "measured_on": "linux"
     }
   ]
