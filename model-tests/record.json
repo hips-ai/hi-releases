@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 75,
-  "issued_at": "2026-12-01T02:05:56Z",
+  "sequence": 76,
+  "issued_at": "2026-12-01T03:00:28Z",
   "results": [
     {
       "agent": "claude",
@@ -660,15 +660,14 @@
       "model": "gpt-oss-20b",
       "model_revision": "gpt-oss-20b-6cee5e81",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-01T02:03:12Z",
-      "run": 46557736826,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-01T02:59:56Z",
+      "run": 46565093442,
       "request_ids": [
-        "req_01m8qndnb2e36t58ca5nhjdqjs",
-        "req_01m8qnds9xe4t8qdpxm2zmdk5m",
-        "req_01m8qnexqdejfazk323wvkxs6h"
+        "req_01m8qrp7pjeefb4s87j5e1fetq",
+        "req_01m8qrpdd1e9er09fr7y2cs6qh"
       ],
       "measured_on": "linux"
     },
@@ -1370,15 +1369,14 @@
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-01T02:04:54Z",
-      "run": 46557736826,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-01T03:00:28Z",
+      "run": 46565093442,
       "request_ids": [
-        "req_01m8qnggnae0ysyrg1vnm74162",
-        "req_01m8qnh0rweertykzft8tfy11m",
-        "req_01m8qnj0kteg5anje3nwbaq81y"
+        "req_01m8qrpwk8enrv5sfe9f0ck7bd",
+        "req_01m8qrqaytehvab78rg08mqyq4"
       ],
       "measured_on": "linux"
     },
