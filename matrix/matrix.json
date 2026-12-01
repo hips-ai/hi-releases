@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 32,
-  "issued_at": "2026-11-30T20:43:03Z",
+  "sequence": 33,
+  "issued_at": "2026-12-01T01:20:39Z",
   "agents": {
     "aider": [
       {
@@ -16,24 +16,24 @@
     "claude": [
       {
         "first": "2.1.314",
-        "last": "2.1.332",
-        "measured": "capture tests of each release in run 45635496253, 2026-11-25, on macOS arm64",
+        "last": "2.1.333",
+        "measured": "capture tests of each release in run 46549969411, 2026-12-01, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.319",
-        "last": "2.1.332",
-        "measured": "capture tests of each release in run 45635496253, 2026-11-25, on Linux x64",
+        "last": "2.1.333",
+        "measured": "capture tests of each release in run 46549969411, 2026-12-01, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "2.1.322",
-        "last": "2.1.332",
-        "measured": "capture tests of each release in run 45635496253, 2026-11-25, on Windows x64",
+        "last": "2.1.333",
+        "measured": "capture tests of each release in run 46549969411, 2026-12-01, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -607,6 +607,22 @@
         "platforms": [
           "macos"
         ]
+      },
+      {
+        "first": "0.10.6",
+        "last": "0.10.6",
+        "measured": "capture tests of each release in run 46549969411, 2026-12-01, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "0.10.6",
+        "last": "0.10.6",
+        "measured": "capture tests of each release in run 46549969411, 2026-12-01, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
       }
     ],
     "qwen": [
@@ -681,6 +697,14 @@
         "platforms": [
           "windows"
         ]
+      },
+      {
+        "release": "0.10.6",
+        "measured": "capture tests of each release in run 46549969411, 2026-12-01, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Every account on this PC and anonymous logons can read its daemon's pipe."
       }
     ]
   }
