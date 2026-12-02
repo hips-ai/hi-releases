@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 80,
-  "issued_at": "2026-12-02T06:02:05Z",
+  "sequence": 81,
+  "issued_at": "2026-12-02T11:58:15Z",
   "results": [
     {
       "agent": "claude",
@@ -220,6 +220,42 @@
         "req_01m8mhkhfze1h9mswbe8a3f15h",
         "req_01m8mhkhjbexsvrke7av3sptvr",
         "req_01m8mhkp4veqkb6gx4carwe5g4"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.173.0",
+      "model": "devstral-small-2-24b-instruct-2512",
+      "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
+      "pool": "certified",
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-12-02T11:58:13Z",
+      "run": 46876229586,
+      "request_ids": [
+        "req_01m8v9x6rmeybrb37xpg82rnpe"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.4.3",
+      "model": "devstral-small-2-24b-instruct-2512",
+      "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
+      "pool": "certified",
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-12-02T11:58:15Z",
+      "run": 46876229586,
+      "request_ids": [
+        "req_01m8v9x85eek2thp1n0hvvcmm1",
+        "req_01m8v9x88zeap9vw8c051f1gmk",
+        "req_01m8v9x8axeg392z92w0jsrztr"
       ],
       "measured_on": "linux"
     },
