@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 78,
-  "issued_at": "2026-12-02T03:01:04Z",
+  "sequence": 79,
+  "issued_at": "2026-12-02T05:19:15Z",
   "results": [
     {
       "agent": "claude",
@@ -24,19 +24,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "deepseek-v4-pro",
       "model_revision": "deepseek-v4-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:03:57Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:00:30Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85z0tw5ejbv32p0jjcp6g19",
-        "req_01m85z0vsde3tar9e6jthzq56k",
-        "req_01m85z0wndecjafq04cfhnksqj"
+        "req_01m8tj05jvea2stm8hhs9m7av9",
+        "req_01m8tj0atyefw8zcq3mxjnnmpb"
       ],
       "measured_on": "linux"
     },
@@ -80,18 +79,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "deepseek-v4-pro-0813",
       "model_revision": "deepseek-v4-pro-0813-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:04:07Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:00:33Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85z14wmexss9frykypbjypj",
-        "req_01m85z15zye2etnde0q8v6vqa0"
+        "req_01m8tj0c1se7prjwpt014jtgmj",
+        "req_01m8tj0dadejevwwexw5757xb1"
       ],
       "measured_on": "linux"
     },
@@ -135,18 +134,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "deepseek-v4.1-flash",
       "model_revision": "deepseek-v4.1-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:04:18Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:00:36Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85z1f78ettvbcf1zdb9tr9f",
-        "req_01m85z1gdaes1rpm2esqamv0bp"
+        "req_01m8tj0eeaew79mb5jtxqvfjea",
+        "req_01m8tj0fh6evhr7pxa2v7v667q"
       ],
       "measured_on": "linux"
     },
@@ -190,18 +189,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "deepseek-v4.1-flash-1017",
       "model_revision": "deepseek-v4.1-flash-1017-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:04:36Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:00:39Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85z1wyseq9b87f19xnzqfzr",
-        "req_01m85z21ceex7a7k1g43k983q4"
+        "req_01m8tj0h6zez3ab42ynz8a2s7y",
+        "req_01m8tj0jp1e2pv4bje3q4gzd8w"
       ],
       "measured_on": "linux"
     },
@@ -262,18 +261,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "gemma-4-31b-it",
       "model_revision": "gemma-4-31b-it-842da379",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:09:08Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:01:20Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85z9wp6ekh9qbfwqf8wkysp",
-        "req_01m85za9cwe9nb6jbcwvkq8ymc"
+        "req_01m8tj0m9me9cvhjy6za2abrmn",
+        "req_01m8tj1s2seextnh8s898y7aq3"
       ],
       "measured_on": "linux"
     },
@@ -365,18 +364,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "gemma-4-e4b-it-8b",
       "model_revision": "gemma-4-e4b-it-8b-4ecc2ba6",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:09:37Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:01:25Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zb6cee3k9zapxf0p8pbfh",
-        "req_01m85zb7yhe96ab98p9kzrv7he"
+        "req_01m8tj1wcgekbbrwg2938hytws",
+        "req_01m8tj1yg9ej6rfe38m0m9dqrq"
       ],
       "measured_on": "linux"
     },
@@ -458,18 +457,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "glm-5.3",
       "model_revision": "glm-5.3-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:09:58Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:01:27Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zbv87ew3trvcgmnv16msw",
-        "req_01m85zbwmqeybbarezhts1aavf"
+        "req_01m8tj217fea883sxsvpwbacbt",
+        "req_01m8tj225pepy9css6b4wfvg1v"
       ],
       "measured_on": "linux"
     },
@@ -513,18 +512,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "glm-5.3-flash",
       "model_revision": "glm-5.3-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-25T10:35:36Z",
-      "run": 45596135625,
+      "tested_at": "2026-12-02T05:01:31Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m894cncmeydam9a6gjbpn77d",
-        "req_01m894csr6et6bw45xbz81shq6"
+        "req_01m8tj23ape8qbd7be5jqwwe5n",
+        "req_01m8tj25a8envazfw7cr7jzgjk"
       ],
       "measured_on": "linux"
     },
@@ -584,18 +583,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:10:38Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:05:00Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zd1sfejttg54agkdgp2tk",
-        "req_01m85zd3q3ebgt2k5m7fv896sn"
+        "req_01m8tj2741e878dkrd4ekt20hs",
+        "req_01m8tj3bqde0gbfhvznzzcd8t5"
       ],
       "measured_on": "linux"
     },
@@ -691,18 +690,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "gpt-oss-20b",
       "model_revision": "gpt-oss-20b-6cee5e81",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:10:57Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:05:10Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zdngpe0sar2gnrntz3pfa",
-        "req_01m85zdpg8e3sr8b0402cew1hr"
+        "req_01m8tj8jvjeetajgxxh0yh5ms4",
+        "req_01m8tj8t04e9v82gq2ne81xtaq"
       ],
       "measured_on": "linux"
     },
@@ -801,18 +800,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "granite-4.2-8b",
       "model_revision": "granite-4.2-8b-a7042144",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:11:17Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:05:33Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85ze7m9eb69gaxbwz8jnr44",
-        "req_01m85ze9feebvbfsky7ee554kw"
+        "req_01m8tj8x1ne5n88s1g5vm0d6bm",
+        "req_01m8tj9cp2ec6vm0fkx3smc7hp"
       ],
       "measured_on": "linux"
     },
@@ -893,18 +892,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "huihui-qwen3.8-27b-abliterated",
       "model_revision": "huihui-qwen3.8-27b-abliterated-739e3c5b",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:11:46Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:06:13Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zezmbepysd34a6nxm3vae",
-        "req_01m85zf3gdehhst0ts0hcga315"
+        "req_01m8tj9k3ne13a6bgbjkx52k0x",
+        "req_01m8tjaa7fejxs81h22m8beyj5"
       ],
       "measured_on": "linux"
     },
@@ -948,18 +947,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "kimi-k3",
       "model_revision": "kimi-k3-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:12:04Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:06:16Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zfpb7e25v30t7dq27afz9",
-        "req_01m85zfqxae1xbpa6jcdaeyafm"
+        "req_01m8tjat6get6v2nqc1x74w1be",
+        "req_01m8tjavr5ek19gz86p4fbqsn0"
       ],
       "measured_on": "linux"
     },
@@ -1003,18 +1002,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "kimi-k3.1-pro",
       "model_revision": "kimi-k3.1-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:16:31Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:06:19Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zqs6fe7yb7spzpjkdgjav",
-        "req_01m85zqw72e789tg4pe4fepvrs"
+        "req_01m8tjaxd1eezr90jwe4t1mgz2",
+        "req_01m8tjaz6cec68732rmqtammwh"
       ],
       "measured_on": "linux"
     },
@@ -1057,17 +1056,17 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
       "result": "fail",
       "reason": "no_tool_call",
       "gateway_code": null,
-      "tested_at": "2026-11-27T14:00:24Z",
-      "run": 46011794891,
+      "tested_at": "2026-12-02T05:06:20Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8emxap1ezyt30sbmetpbxay"
+        "req_01m8tjb0rveqys5yatbz2ze544"
       ],
       "measured_on": "linux"
     },
@@ -1106,18 +1105,21 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-11-27T14:29:43Z",
-      "run": 46016142175,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-02T05:08:13Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8epjgrremcrp246fze3zx3g",
-        "req_01m8epjrt2e9p9cgepf72r38gv"
+        "req_01m8tjb1jqey3rka5wx7hmnvm6",
+        "req_01m8tjbzjfe2asymszhwjja0e0",
+        "req_01m8tjcxe1e8sbhg2kd1bev2t1",
+        "req_01m8tjdv96e4qbh7a46dr8tj2d",
+        "req_01m8tje6mqe5hbp6k8f8jx8j1p"
       ],
       "measured_on": "linux"
     },
@@ -1143,17 +1145,17 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
       "result": "fail",
       "reason": "no_tool_call",
       "gateway_code": null,
-      "tested_at": "2026-11-27T14:01:22Z",
-      "run": 46011794891,
+      "tested_at": "2026-12-02T05:08:14Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8emz2qae0varnk2rcgq4m1w"
+        "req_01m8tjefepe2haxpekfmttdcxe"
       ],
       "measured_on": "linux"
     },
@@ -1209,18 +1211,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "north-mini-code-1.0-30b",
       "model_revision": "north-mini-code-1.0-30b-d11e61a8",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:16:44Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:08:27Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m85zr48ze38se545y5e3jr8e",
-        "req_01m85zr8vne1xv3macngtpax1n"
+        "req_01m8tjeg8ze6arvmvxvqkfe4s2",
+        "req_01m8tjen0zegaaz1hy7dt0c46w"
       ],
       "measured_on": "linux"
     },
@@ -1282,24 +1284,24 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
       "pool": "certified",
       "result": "fail",
       "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-11-29T16:07:18Z",
-      "run": 46281260304,
+      "tested_at": "2026-12-02T05:12:35Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8m0qqtye0eajmwg3v85pcpv",
-        "req_01m8m0s7x9epsbjctnb4qbvp93",
-        "req_01m8m0sqb1e78byt7x9g5qbd0x",
-        "req_01m8m0t4jfehtafjqwhr60wk00",
-        "req_01m8m0thb2e299fv2wwyndrdyn",
-        "req_01m8m0tykeeayaq63vefyb8wa0",
-        "req_01m8m0vad5ep588ewreqa2ct3c",
-        "req_01m8m0vvmse2hs0xczrdfcnyf0"
+        "req_01m8tjex53e7mayac249y70x2p",
+        "req_01m8tjfgx4eqxbbwpxmcgd82wt",
+        "req_01m8tjg08ye008wv9y9a5ae67x",
+        "req_01m8tjgjsvek5vqadqb6sfrtqw",
+        "req_01m8tjh20ted1r4bdktd8pw9ta",
+        "req_01m8tjhcz4e3t82fd3vmzwv1m0",
+        "req_01m8tjhwsre9g9esp92636qdqj",
+        "req_01m8tjjeeveqdr19mqrhgamsqc"
       ],
       "measured_on": "linux"
     },
@@ -1328,18 +1330,21 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-11-29T12:59:18Z",
-      "run": 46264860852,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-02T05:14:29Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8kp69pcegd9x8fmd357ptn2",
-        "req_01m8kp6neve7csspbw427yxykb"
+        "req_01m8tjpftre4vr2tw0ccce2sae",
+        "req_01m8tjqdpnejv999jfsdqp0w5h",
+        "req_01m8tjrbh6estvts2sckgsmfv5",
+        "req_01m8tjs9che388r7nwnp8y1316",
+        "req_01m8tjspxsep28npex3pnyq0ab"
       ],
       "measured_on": "linux"
     },
@@ -1399,18 +1404,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:21:59Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:15:17Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8600cyqebktxjnrdbg2jpeq",
-        "req_01m860160dep6sqg8tmdphx1nf"
+        "req_01m8tjsys4ekea8qr1kk3888zq",
+        "req_01m8tjtdf3eegv1m2w52b651gf"
       ],
       "measured_on": "linux"
     },
@@ -1490,18 +1495,21 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "qwen3.5-9b",
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
       "result": "fail",
-      "reason": "no_answer",
-      "gateway_code": null,
-      "tested_at": "2026-11-29T12:59:39Z",
-      "run": 46264860852,
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-02T05:17:10Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8kp6x1xe33rc6t19mr8xt54",
-        "req_01m8kp78kee9hb75fqvxnysxxz"
+        "req_01m8tjvdnxe9rvj1ny4r1va3qc",
+        "req_01m8tjwbh9e2tbsknw7b2d3gge",
+        "req_01m8tjx9ceexpap2pvhaa028qy",
+        "req_01m8tjy780e4wrtv302ccmfcpy",
+        "req_01m8tjykemenetw12694jkmhbs"
       ],
       "measured_on": "linux"
     },
@@ -1545,18 +1553,19 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-11-29T13:00:00Z",
-      "run": 46264860852,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-02T05:18:02Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8kp7hrjemh8daae9hnx02a7",
-        "req_01m8kp7yfce53t9amtja6ex4np"
+        "req_01m8tjywmae6hbdz4t8k09bbj0",
+        "req_01m8tjza9me15s52329xj09c1q",
+        "req_01m8tk0851e0e8tt1hsxwky70g"
       ],
       "measured_on": "linux"
     },
@@ -1618,18 +1627,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "qwen3.6-40b-uncensor",
       "model_revision": "qwen3.6-40b-uncensor-bc23dff6",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-24T05:24:12Z",
-      "run": 45330436483,
+      "tested_at": "2026-12-02T05:19:07Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8605mn0eqj9hfnyyx046w0r",
-        "req_01m8605t0zeem9367ecjtdynrw"
+        "req_01m8tk0fexepn82yrwkfz9b27h",
+        "req_01m8tk14bfec2s2nx6z4x74tek"
       ],
       "measured_on": "linux"
     },
@@ -1710,17 +1719,17 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.172.0",
+      "agent_version": "0.173.0",
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
       "result": "fail",
       "reason": "no_tool_call",
       "gateway_code": null,
-      "tested_at": "2026-11-27T14:02:22Z",
-      "run": 46011794891,
+      "tested_at": "2026-12-02T05:19:08Z",
+      "run": 46813747234,
       "request_ids": [
-        "req_01m8en0xjjezctwkn39dhgsb7q"
+        "req_01m8tk2erfe9ht1rdqpq5hf7ch"
       ],
       "measured_on": "linux"
     },
