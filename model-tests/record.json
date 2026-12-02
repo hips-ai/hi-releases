@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 77,
-  "issued_at": "2026-12-02T02:09:46Z",
+  "sequence": 78,
+  "issued_at": "2026-12-02T03:01:04Z",
   "results": [
     {
       "agent": "claude",
@@ -1531,13 +1531,14 @@
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-02T02:08:35Z",
-      "run": 46791809628,
+      "tested_at": "2026-12-02T03:01:04Z",
+      "run": 46799185763,
       "request_ids": [
-        "req_01m8t85hhte1asfs9tpdqc13ww"
+        "req_01m8tb4p48e1cs0802atymdwnh",
+        "req_01m8tb58rqe0crz59dtfbm1jmr"
       ],
       "measured_on": "linux"
     },
