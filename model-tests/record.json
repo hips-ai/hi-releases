@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 89,
-  "issued_at": "2026-12-03T08:00:19Z",
+  "sequence": 90,
+  "issued_at": "2026-12-03T08:43:26Z",
   "results": [
     {
       "agent": "claude",
@@ -247,16 +247,12 @@
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "fail",
+      "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:04:45Z",
-      "run": 47016583741,
-      "request_ids": [
-        "req_01m8wtb7cyef2rt21774pfkn9j",
-        "req_01m8wtb7geemdtq4yd0sej5fqs",
-        "req_01m8wtb7gae9avkswx9e6hntet"
-      ],
+      "tested_at": "2026-12-03T08:43:09Z",
+      "run": 47068234172,
+      "request_ids": [],
       "measured_on": "linux"
     },
     {
