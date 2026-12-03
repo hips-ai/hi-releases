@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 83,
-  "issued_at": "2026-12-03T03:10:45Z",
+  "sequence": 84,
+  "issued_at": "2026-12-03T04:06:29Z",
   "results": [
     {
       "agent": "claude",
@@ -46,15 +46,15 @@
       "model": "deepseek-v4-pro",
       "model_revision": "deepseek-v4-pro-1",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:04:22Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-03T04:00:27Z",
+      "run": 47031821404,
       "request_ids": [
-        "req_01m8wtahbcek1az9dc1w1886m4",
-        "req_01m8wtahe0ex7by4m99e2x8x28",
-        "req_01m8wtahh3emxap3vg8jykdp73"
+        "req_01m8x0z041ew1bdchmtbjwf2bn",
+        "req_01m8x0z06wef8v7k5rscder6zy",
+        "req_01m8x0z18jentbs9ge64yf16j0"
       ],
       "measured_on": "linux"
     },
@@ -663,14 +663,15 @@
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T03:03:02Z",
-      "run": 47024216747,
+      "tested_at": "2026-12-03T04:03:37Z",
+      "run": 47031821404,
       "request_ids": [
-        "req_01m8wxn5sfe76vfkjm6bqsb5t4",
-        "req_01m8wxngcae77bzgchpjy6vwy7"
+        "req_01m8x0z70vemd9sqpq2qj8fsr8",
+        "req_01m8x0z73zev18ae9m05ba96bz",
+        "req_01m8x14knfevcsfdp6sdhv9fww"
       ],
       "measured_on": "linux"
     },
@@ -1123,19 +1124,19 @@
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T02:15:45Z",
-      "run": 47016583741,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-03T04:05:30Z",
+      "run": 47031821404,
       "request_ids": [
-        "req_01m8wtvzr0ejg82jtcthzj8k82",
-        "req_01m8wtvzv5egbv79y138q7h36y",
-        "req_01m8wtvzxae4ztymx3vdqfc68n",
-        "req_01m8wtwxkye15vvmnhhsrpw3jv",
-        "req_01m8wtxvaxebja2bzx6qdkfww2",
-        "req_01m8wtys2decsvdb46ktd5sfsh",
-        "req_01m8wtzbz7ebbb1c0g19bpqj6m"
+        "req_01m8x14xnrezqtnmew9x6wtfpb",
+        "req_01m8x14xrxe69sf2j8b1wks6yy",
+        "req_01m8x14xsre9mrtf05077028cp",
+        "req_01m8x15vfqet2vqtxz219vgf0n",
+        "req_01m8x16s7ce7rbcc29yymn5krj",
+        "req_01m8x17pz8eqbrwabknwvddqht",
+        "req_01m8x18apcejjadsw0vk9dkh63"
       ],
       "measured_on": "linux"
     },
@@ -1216,15 +1217,16 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T03:05:16Z",
-      "run": 47024216747,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "context_length_exceeded",
+      "tested_at": "2026-12-03T04:05:46Z",
+      "run": 47031821404,
       "request_ids": [
-        "req_01m8wxsk9de35aa7cy0eaarpej",
-        "req_01m8wxskezetctxnsejcb41j7t",
-        "req_01m8wxsk5tedrrqv88tmf4t19h"
+        "req_01m8x18btme90sc4jpsfm03any",
+        "req_01m8x18byzedta400hjg7k1pxq",
+        "req_01m8x18c2we4kabzxrrz0r0tf4",
+        "req_01m8x18bqqeshskb9etn4pnk1w"
       ],
       "measured_on": "linux"
     },
@@ -1780,15 +1782,15 @@
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "context_length_exceeded",
-      "tested_at": "2026-12-03T03:10:45Z",
-      "run": 47024216747,
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-12-03T04:06:29Z",
+      "run": 47031821404,
       "request_ids": [
-        "req_01m8wy3m4cegrr59694xt6jpfe",
-        "req_01m8wy3ma6ers8y7kb017dg76c",
-        "req_01m8wy3me4ekz8218qk4xcsq08"
+        "req_01m8x1a4a4eswrw11twjehqtna",
+        "req_01m8x1a4cteyda9g1y23xnesp3",
+        "req_01m8x1a4fpewr8hxkrhvcd03ae"
       ],
       "measured_on": "linux"
     }
