@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 91,
-  "issued_at": "2026-12-03T09:00:41Z",
+  "sequence": 92,
+  "issued_at": "2026-12-03T10:59:01Z",
   "results": [
     {
       "agent": "claude",
@@ -1205,14 +1205,16 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T09:00:41Z",
-      "run": 47071537832,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "context_length_exceeded",
+      "tested_at": "2026-12-03T10:59:01Z",
+      "run": 47091215341,
       "request_ids": [
-        "req_01m8xj4c29et2twmx6n99jczv3",
-        "req_01m8xj4bykec3t0hj4gw9q61v4"
+        "req_01m8xrx20hewrrnte2fmnfpcqd",
+        "req_01m8xrx238eh6rd5hmr4snzwwr",
+        "req_01m8xrx27yeakama7jk2nen4ex",
+        "req_01m8xrx1y5ex1rhk4wb6aktcnn"
       ],
       "measured_on": "linux"
     },
