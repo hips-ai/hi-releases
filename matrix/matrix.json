@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 42,
-  "issued_at": "2026-12-03T16:56:35Z",
+  "sequence": 43,
+  "issued_at": "2026-12-03T20:53:15Z",
   "agents": {
     "aider": [
       {
@@ -749,6 +749,32 @@
     ]
   },
   "red": {
+    "claude": [
+      {
+        "release": "2.1.336",
+        "measured": "capture tests of each release in run 47196937577, 2026-12-03, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "Capture test claude_code_s_1m_tier_gives_each_row_its_window failed: no turn of the conversation reached the stand-in."
+      },
+      {
+        "release": "2.1.336",
+        "measured": "capture tests of each release in run 47196937577, 2026-12-03, on macOS arm64",
+        "platforms": [
+          "macos"
+        ],
+        "what": "Capture test claude_code_s_1m_tier_gives_each_row_its_window failed: no turn of the conversation reached the stand-in."
+      },
+      {
+        "release": "2.1.336",
+        "measured": "capture tests of each release in run 47196937577, 2026-12-03, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test claude_code_s_1m_tier_gives_each_row_its_window failed: no turn of the conversation reached the stand-in."
+      }
+    ],
     "hermes": [
       {
         "release": "0.23.3",
