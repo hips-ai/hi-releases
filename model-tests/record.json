@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 97,
-  "issued_at": "2026-12-03T20:37:15Z",
+  "sequence": 98,
+  "issued_at": "2026-12-04T01:17:26Z",
   "results": [
     {
       "agent": "claude",
@@ -230,13 +230,13 @@
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "fail",
+      "reason": "no_tool_call",
       "gateway_code": null,
-      "tested_at": "2026-12-02T11:58:13Z",
-      "run": 46876229586,
+      "tested_at": "2026-12-04T01:17:26Z",
+      "run": 47241465057,
       "request_ids": [
-        "req_01m8v9x6rmeybrb37xpg82rnpe"
+        "req_01m8za1axhex7awgykbd8r0w9q"
       ],
       "measured_on": "linux"
     },
