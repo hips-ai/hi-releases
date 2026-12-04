@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 102,
-  "issued_at": "2026-12-04T21:03:09Z",
+  "sequence": 103,
+  "issued_at": "2026-12-04T21:58:44Z",
   "results": [
     {
       "agent": "claude",
@@ -368,15 +368,14 @@
       "model": "gemma-4-e4b-it-8b",
       "model_revision": "gemma-4-e4b-it-8b-4ecc2ba6",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-04T20:59:07Z",
-      "run": 47423759573,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-04T21:58:28Z",
+      "run": 47433420476,
       "request_ids": [
-        "req_01m91dkpn0eak9g0v9knkyb44k",
-        "req_01m91dkxbeek7vyvgvwwwxnb39",
-        "req_01m91dmz8kegwasmc3j0m6nym6"
+        "req_01m91h11qdenwah9d83jtf6tp5",
+        "req_01m91h16aqef4sgaxndwz7yqzj"
       ],
       "measured_on": "linux"
     },
@@ -1400,15 +1399,14 @@
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-04T21:02:04Z",
-      "run": 47423759573,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-04T21:58:44Z",
+      "run": 47433420476,
       "request_ids": [
-        "req_01m91drpdfe6grgybfkd716n4z",
-        "req_01m91ds7xre1mbdhajx1jvhj2a",
-        "req_01m91dtcqweqfrtqczqfg6th7r"
+        "req_01m91h1rjbe1j9ngze94g34r0t",
+        "req_01m91h24d6e4ga6njx91ry8bab"
       ],
       "measured_on": "linux"
     },
