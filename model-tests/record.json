@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 98,
-  "issued_at": "2026-12-04T01:17:26Z",
+  "sequence": 99,
+  "issued_at": "2026-12-04T04:28:11Z",
   "results": [
     {
       "agent": "claude",
@@ -1216,17 +1216,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.330",
+      "agent_version": "2.1.335",
       "model": "north-mini-code-1.0-30b",
       "model_revision": "north-mini-code-1.0-30b-d11e61a8",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-21T12:48:48Z",
-      "run": 44905584271,
+      "tested_at": "2026-12-04T04:28:11Z",
+      "run": 47266669872,
       "request_ids": [
-        "req_01m7z2dx5nezcv6xa948f24fwf"
+        "req_01m8zmye10epn9nywdj1nytg4p",
+        "req_01m8zmygpaenpsxn9rs6se3yd1"
       ],
       "measured_on": "linux"
     },
