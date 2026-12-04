@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 103,
-  "issued_at": "2026-12-04T21:58:44Z",
+  "sequence": 104,
+  "issued_at": "2026-12-04T23:58:28Z",
   "results": [
     {
       "agent": "claude",
@@ -1504,17 +1504,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.332",
+      "agent_version": "2.1.337",
       "model": "qwen3.5-9b",
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-25T20:23:23Z",
-      "run": 45693145836,
+      "tested_at": "2026-12-04T23:58:28Z",
+      "run": 47450685386,
       "request_ids": [
-        "req_01m8a614pye8v9f4pajb9eey57"
+        "req_01m91qwjgkem99sbhq6583gh49",
+        "req_01m91qx2bqeahsp034m5d8rtws"
       ],
       "measured_on": "linux"
     },
