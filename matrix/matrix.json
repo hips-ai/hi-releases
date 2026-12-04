@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 44,
-  "issued_at": "2026-12-04T04:45:49Z",
+  "sequence": 45,
+  "issued_at": "2026-12-04T18:42:33Z",
   "agents": {
     "aider": [
       {
@@ -559,6 +559,22 @@
         "platforms": [
           "windows"
         ]
+      },
+      {
+        "first": "0.23.6",
+        "last": "0.23.6",
+        "measured": "capture tests of each release in run 47396363439, 2026-12-04, on Linux x64, measured again by hand",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "0.23.6",
+        "last": "0.23.6",
+        "measured": "capture tests of each release in run 47396363439, 2026-12-04, on macOS arm64, measured again by hand",
+        "platforms": [
+          "macos"
+        ]
       }
     ],
     "kilo": [
@@ -789,22 +805,6 @@
         "platforms": [
           "macos"
         ]
-      },
-      {
-        "release": "0.23.6",
-        "measured": "capture tests of each release in run 46842959682, 2026-12-02, on Linux x64",
-        "platforms": [
-          "linux"
-        ],
-        "what": "Capture test hermes_s_blank_meet_line_never_puts_the_relay_key_on_meet failed: Hermes's own interpreter printed no line of this case."
-      },
-      {
-        "release": "0.23.6",
-        "measured": "capture tests of each release in run 46842959682, 2026-12-02, on macOS arm64",
-        "platforms": [
-          "macos"
-        ],
-        "what": "Capture test hermes_s_blank_meet_line_never_puts_the_relay_key_on_meet failed: Hermes's own interpreter printed no line of this case."
       }
     ],
     "prime-agent": [
