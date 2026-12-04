@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 100,
-  "issued_at": "2026-12-04T05:12:12Z",
+  "sequence": 101,
+  "issued_at": "2026-12-04T05:59:18Z",
   "results": [
     {
       "agent": "claude",
@@ -1367,17 +1367,14 @@
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-04T05:06:09Z",
-      "run": 47270191637,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-04T05:58:00Z",
+      "run": 47277541849,
       "request_ids": [
-        "req_01m8zq0mhjes6vgag955xbgcmd",
-        "req_01m8zq1j5xet1881wh7h8m4h4n",
-        "req_01m8zq2ftxed09qe9qf6wrz3qe",
-        "req_01m8zq3dfcesta9gavtbqxjr0t",
-        "req_01m8zq3wtnejhspky67ehfdmzx"
+        "req_01m8zt26khenr9rzqbkjj4f4kx",
+        "req_01m8zt2tave3tv5pgxbe1jxxq7"
       ],
       "measured_on": "linux"
     },
@@ -1532,16 +1529,13 @@
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
       "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-04T05:08:58Z",
-      "run": 47270191637,
+      "reason": "no_answer",
+      "gateway_code": null,
+      "tested_at": "2026-12-04T05:58:23Z",
+      "run": 47277541849,
       "request_ids": [
-        "req_01m8zq5t5eehpvgmb1xnd6vatz",
-        "req_01m8zq6qw9e60sdana9fg5kkwf",
-        "req_01m8zq7nk0eqt8xh01btkg4r7h",
-        "req_01m8zq8k70ezjvd5sabgy03z28",
-        "req_01m8zq90g3epbs6ndey11eeta3"
+        "req_01m8zt32cdezbvqaqpmk6gn2fm",
+        "req_01m8zt3fbbee2rjrp2y1mfrd0z"
       ],
       "measured_on": "linux"
     },
@@ -1585,17 +1579,14 @@
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-04T05:10:54Z",
-      "run": 47270191637,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-04T05:58:48Z",
+      "run": 47277541849,
       "request_ids": [
-        "req_01m8zq9a3yes7t0cvab6x0s2tx",
-        "req_01m8zqa7s6ektbmh8gf1wv6mxe",
-        "req_01m8zqb5e6ebs93x63safm699b",
-        "req_01m8zqc33vetzvtypwgx6q69sv",
-        "req_01m8zqchx9ej2sx7bk8ww0gbep"
+        "req_01m8zt3rn4e6s824yc76789vx5",
+        "req_01m8zt49smefmt5bwp3kh6c99q"
       ],
       "measured_on": "linux"
     },
