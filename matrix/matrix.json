@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 47,
-  "issued_at": "2026-12-05T00:59:22Z",
+  "sequence": 48,
+  "issued_at": "2026-12-05T04:47:06Z",
   "agents": {
     "aider": [
       {
@@ -466,6 +466,30 @@
         "first": "1.0.100",
         "last": "1.0.100",
         "measured": "capture tests of each release in run 47007750775, 2026-12-03, on Windows x64",
+        "platforms": [
+          "windows"
+        ]
+      },
+      {
+        "first": "1.0.104",
+        "last": "1.0.104",
+        "measured": "capture tests of each release in run 47478729066, 2026-12-05, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "1.0.104",
+        "last": "1.0.104",
+        "measured": "capture tests of each release in run 47478729066, 2026-12-05, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "1.0.104",
+        "last": "1.0.104",
+        "measured": "capture tests of each release in run 47478729066, 2026-12-05, on Windows x64",
         "platforms": [
           "windows"
         ]
