@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 104,
-  "issued_at": "2026-12-04T23:58:28Z",
+  "sequence": 105,
+  "issued_at": "2026-12-05T02:27:15Z",
   "results": [
     {
       "agent": "claude",
@@ -42,19 +42,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "deepseek-v4-pro",
       "model_revision": "deepseek-v4-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T04:00:27Z",
-      "run": 47031821404,
+      "tested_at": "2026-12-05T01:57:42Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8x0z041ew1bdchmtbjwf2bn",
-        "req_01m8x0z06wef8v7k5rscder6zy",
-        "req_01m8x0z18jentbs9ge64yf16j0"
+        "req_01m91yqpqrecr9ax8srhqk1t33",
+        "req_01m91yqpsyem5rftz3sn7rx6x5",
+        "req_01m91yqqnxek0t2f9qwmcx2mvw"
       ],
       "measured_on": "linux"
     },
@@ -97,19 +97,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "deepseek-v4-pro-0813",
       "model_revision": "deepseek-v4-pro-0813-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:04:27Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T01:57:44Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtan0weqzsdj1w6bhvyzy8",
-        "req_01m8wtan41e6msdwc1x8gyz4qr",
-        "req_01m8wtanzxe7584wwtcjc4kew6"
+        "req_01m91yqsskek88qk515sybsnpz",
+        "req_01m91yqswaea68ps2dnbhwg78v",
+        "req_01m91yqthrecab9s0b4h7eejwb"
       ],
       "measured_on": "linux"
     },
@@ -152,19 +152,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "deepseek-v4.1-flash",
       "model_revision": "deepseek-v4.1-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:04:33Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T01:57:47Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtat80eghvdxa4bm66xa3g",
-        "req_01m8wtatbmezfbk47tdzvbbw89",
-        "req_01m8wtavawejy97vzgk23057tr"
+        "req_01m91yqvzhe6htgbme8bgpx7e6",
+        "req_01m91yqw25e7nbajm76w1n6k34",
+        "req_01m91yqxb2ebg8y97y3mrtbw5b"
       ],
       "measured_on": "linux"
     },
@@ -207,19 +207,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "deepseek-v4.1-flash-1017",
       "model_revision": "deepseek-v4.1-flash-1017-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:04:40Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T01:57:50Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtb0rzegpbce5r9qnqh3jq",
-        "req_01m8wtb0wce7e9bjw53brwk9te",
-        "req_01m8wtb1zpecya7aezdsycjyyg"
+        "req_01m91yqzaeekbrn6cpan10c6d7",
+        "req_01m91yqzcte7vr9nmm5xvhk52a",
+        "req_01m91yr07pevsb16rch00qrkxj"
       ],
       "measured_on": "linux"
     },
@@ -243,16 +243,22 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T08:43:09Z",
-      "run": 47068234172,
-      "request_ids": [],
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T01:59:08Z",
+      "run": 47464486281,
+      "request_ids": [
+        "req_01m91yr1qse80ant0d97d8hq55",
+        "req_01m91yr1r4ee9rhptjbwhn33bc",
+        "req_01m91yr1v6ek6t4165bkkd5wex",
+        "req_01m91yrzenet3aj9zz9ydb4frc",
+        "req_01m91ysfc8eh6b51nvqcekqrqs"
+      ],
       "measured_on": "linux"
     },
     {
@@ -328,20 +334,16 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "gemma-4-31b-it",
       "model_revision": "gemma-4-31b-it-842da379",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
+      "result": "fail",
+      "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-12-03T03:02:35Z",
-      "run": 47024216747,
-      "request_ids": [
-        "req_01m8wxksyhe1cvq3kz57b8snfr",
-        "req_01m8wxkt28efg8bevchpta157p",
-        "req_01m8wxn0p6ezg8wxe0n4je2cq9"
-      ],
+      "tested_at": "2026-12-05T02:03:23Z",
+      "run": 47464486281,
+      "request_ids": [],
       "measured_on": "linux"
     },
     {
@@ -436,19 +438,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "gemma-4-e4b-it-8b",
       "model_revision": "gemma-4-e4b-it-8b-4ecc2ba6",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:05:38Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T02:03:38Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtcpkmehzaf85nxt4qqvmm",
-        "req_01m8wtcpq4e0gsye9vfmz8d7t7",
-        "req_01m8wtct0xe87tv00pqvkcdm63"
+        "req_01m91z271zeph8ntsq2jentatb",
+        "req_01m91z274eenavq96pnw0xfhkq",
+        "req_01m91z2jqrewq9hc6rv8pxy4ze"
       ],
       "measured_on": "linux"
     },
@@ -511,19 +513,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "glm-5.3",
       "model_revision": "glm-5.3-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:05:42Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T02:03:40Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtcygae4wv1snjc14cct7z",
-        "req_01m8wtcyjze7jbgr2k8sbp32t2",
-        "req_01m8wtcz9nek18h8eb5bwt5q7a"
+        "req_01m91z2n5teg7bbsy7j15zgy73",
+        "req_01m91z2n8neycvsezs1sq4xbtj",
+        "req_01m91z2p5xeh58at33dtvy0a7m"
       ],
       "measured_on": "linux"
     },
@@ -566,19 +568,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "glm-5.3-flash",
       "model_revision": "glm-5.3-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:05:53Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T02:03:45Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtd6tfe5zv8yzqq18qppkm",
-        "req_01m8wtd6xzej79363xqt1bevjk",
-        "req_01m8wtd8zdeqctjy654tvzark2"
+        "req_01m91z2qxmenz8f45428zdskbp",
+        "req_01m91z2qzre6pst6jpseemfj76",
+        "req_01m91z2sk0ermaqwtt8jp7x92b"
       ],
       "measured_on": "linux"
     },
@@ -655,19 +657,22 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-03T04:03:37Z",
-      "run": 47031821404,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:05:21Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8x0z70vemd9sqpq2qj8fsr8",
-        "req_01m8x0z73zev18ae9m05ba96bz",
-        "req_01m8x14knfevcsfdp6sdhv9fww"
+        "req_01m91z2wb5eprrzap3k7d6ezca",
+        "req_01m91z3t2qedgrndq496mm4kav",
+        "req_01m91z2w80etza6xxgg1hg2qfs",
+        "req_01m91z4qrbejhapeggn44p3833",
+        "req_01m91z4sqze1btq87497q3xw0b",
+        "req_01m91z5qg4efptxh846srkp7sg"
       ],
       "measured_on": "linux"
     },
@@ -876,19 +881,21 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "granite-4.2-8b",
       "model_revision": "granite-4.2-8b-a7042144",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-03T03:04:15Z",
-      "run": 47024216747,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:06:49Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wxqq35epca3d6dmyezwy9f",
-        "req_01m8wxqq6xen5vs71z3c8q4w97",
-        "req_01m8wxr3rheebbja3wpw4p9pfk"
+        "req_01m91z6d3ee4nt79ajm6j2v435",
+        "req_01m91z6d0cepjv0a56ffpwjbj4",
+        "req_01m91z7ascegctyjp1zhms6zbs",
+        "req_01m91z7cc1e66bj77yqmy7je9c",
+        "req_01m91z8a1keamtxv82k4agbxc1"
       ],
       "measured_on": "linux"
     },
@@ -950,19 +957,20 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "huihui-qwen3.8-27b-abliterated",
       "model_revision": "huihui-qwen3.8-27b-abliterated-739e3c5b",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-03T02:13:31Z",
-      "run": 47016583741,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:07:00Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtv1ghesetr5re4ej7jn3a",
-        "req_01m8wtv1kyen4rgdsgb415mfm3",
-        "req_01m8wtv6deevwvppdngwh4g1gt"
+        "req_01m91z8frmefsbne06acnp9vf8",
+        "req_01m91z8fvse1qrvx8vt86kn65d",
+        "req_01m91z8fxzeyxrrqmk5av4fqdh",
+        "req_01m91z8pfxeb5avgqzcr4yhsr6"
       ],
       "measured_on": "linux"
     },
@@ -1005,19 +1013,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "kimi-k3",
       "model_revision": "kimi-k3-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:13:38Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T02:07:04Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtvdr0ergrmt50h0f4265c",
-        "req_01m8wtvdnsedpbpx082418rvhs",
-        "req_01m8wtvfdbebq9h8hnfpj5g66e"
+        "req_01m91z8th6e9ntzs1j1gh6z8h2",
+        "req_01m91z8tkxew0syb5x9nkq5w7x",
+        "req_01m91z8wn0e41atbd17x2m7pme"
       ],
       "measured_on": "linux"
     },
@@ -1060,19 +1068,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "kimi-k3.1-pro",
       "model_revision": "kimi-k3.1-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:13:53Z",
-      "run": 47016583741,
+      "tested_at": "2026-12-05T02:07:08Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wtvqxaenqada041zr0zwx1",
-        "req_01m8wtvr05ebzvygm9axpat3nv",
-        "req_01m8wtvx7dew1s8cm1mbzc87q5"
+        "req_01m91z8yrkextbgd0heq147t2m",
+        "req_01m91z8yvpegkrxt61mxa7qz2k",
+        "req_01m91z906aeea98dfm598vtcny"
       ],
       "measured_on": "linux"
     },
@@ -1113,16 +1121,24 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T05:04:52Z",
-      "run": 47039203714,
-      "request_ids": [],
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:08:56Z",
+      "run": 47464486281,
+      "request_ids": [
+        "req_01m91z928be5hscfdvc3wakk1s",
+        "req_01m91z92bdescbp2q4exwpafzq",
+        "req_01m91z92bcew5spdkrdynne4sk",
+        "req_01m91za037escard2eggzefw2y",
+        "req_01m91zaxsaev7ajwmg3cz48bwt",
+        "req_01m91zb5qwe3ctfw1a3kjnsc4h",
+        "req_01m91zc3feebbv6yazw643n98m"
+      ],
       "measured_on": "linux"
     },
     {
@@ -1162,19 +1178,23 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-03T03:05:00Z",
-      "run": 47024216747,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:11:05Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wxrxmter8rm2h0d17jz32a",
-        "req_01m8wxrxrbeydtkthyhdc0s5vr",
-        "req_01m8wxsa3eedrts1qedt4gkbpf"
+        "req_01m91zcc74e7h8cz5r6nnj707w",
+        "req_01m91zcca3e8jatc2p1e64tbcm",
+        "req_01m91zccb3effa8wa6npgr2h84",
+        "req_01m91zda3qesfrfef5fnejf5fm",
+        "req_01m91ze7twen8bmh24nqnfz9rg",
+        "req_01m91zf5gje5c9vxxvhcw6ka35",
+        "req_01m91zfr5qehdv3cpdcw9nj4ch"
       ],
       "measured_on": "linux"
     },
@@ -1198,16 +1218,24 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T20:37:15Z",
-      "run": 47196937577,
-      "request_ids": [],
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:13:53Z",
+      "run": 47464486281,
+      "request_ids": [
+        "req_01m91zg9v5eh0b8zcf6kym2et4",
+        "req_01m91zg9xgex7aajgpd5wzgrb1",
+        "req_01m91zg9yaeee97b62egzev6fn",
+        "req_01m91zga0tec780gx7tzw46199",
+        "req_01m91zh7nzedp809qgf3ja726g",
+        "req_01m91zj5cbecatsc4r313v1280",
+        "req_01m91zk325ees849f38dr57dsv"
+      ],
       "measured_on": "linux"
     },
     {
@@ -1283,19 +1311,19 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "north-mini-code-1.0-30b",
       "model_revision": "north-mini-code-1.0-30b-d11e61a8",
       "pool": "certified",
       "result": "fail",
       "reason": "no_answer",
       "gateway_code": null,
-      "tested_at": "2026-12-03T03:05:57Z",
-      "run": 47024216747,
+      "tested_at": "2026-12-05T02:14:16Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wxt37ee4za5mjkx97pnw85",
-        "req_01m8wxt3b7e03b6xm3419wn7jk",
-        "req_01m8wxv71feq0abf6vm3wx7thb"
+        "req_01m91znemcet69140y6a50t556",
+        "req_01m91zneq7e95b3yd69exb5496",
+        "req_01m91znxt8ercrfrvc3pasda40"
       ],
       "measured_on": "linux"
     },
@@ -1338,22 +1366,23 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
       "pool": "certified",
       "result": "fail",
-      "reason": "tool_result_not_sent",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T02:19:35Z",
-      "run": 47016583741,
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:15:53Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wv3m9derk847wxvgg9sbaz",
-        "req_01m8wv3mcee7f8m37fxwanqzfe",
-        "req_01m8wv4e84e379w9gah2zpm67y",
-        "req_01m8wv53wwe6v9b2qz1x8a7qx0",
-        "req_01m8wv5ds3e74bh3z14vse604q",
-        "req_01m8wv5vqke4b90gjk0apngrte"
+        "req_01m91zp4nney4v9f35qqp2sw5r",
+        "req_01m91zp4kaewxba76k4ed7g3d6",
+        "req_01m91zq26keadv4x16p263dyxn",
+        "req_01m91zqnreemp8y3t2kqf4h0g3",
+        "req_01m91zqnyme62ajw3c4y0b5xgx",
+        "req_01m91zrkn8ez2b6q60bwnamjay",
+        "req_01m91zrkgnevwse8367cc08qgp"
       ],
       "measured_on": "linux"
     },
@@ -1378,17 +1407,23 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T05:09:24Z",
-      "run": 47039203714,
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:18:02Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8x4nkzrecsbzf6vfsm4tqry"
+        "req_01m91zs3dae9evkxaq64dqn66p",
+        "req_01m91zs3g0ee09ppe74y1be2h9",
+        "req_01m91zs3h9e3mt7g8k7y5wwrhe",
+        "req_01m91zt169e35bqep5qae64g92",
+        "req_01m91ztyw1epkr0rhvdsaz7s4v",
+        "req_01m91zvwjpempakavtf71w3rvy",
+        "req_01m91zwjkvetctp91y9yfyg7nw"
       ],
       "measured_on": "linux"
     },
@@ -1466,19 +1501,20 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-03T02:24:34Z",
-      "run": 47016583741,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:18:36Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wvfef6ej7akw7a52jrdjr0",
-        "req_01m8wvfek5e7yax56yq42gc5np",
-        "req_01m8wvfg71eqga2ety65pezhyp"
+        "req_01m91zx1ezerwtpy3t8g9whk5x",
+        "req_01m91zx1c8e48b3t2gnh16q7re",
+        "req_01m91zxyzees3v9g7vthr7n5eb",
+        "req_01m91zy07cegbaakehh0z2h1nb"
       ],
       "measured_on": "linux"
     },
@@ -1540,16 +1576,23 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "qwen3.5-9b",
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T03:10:28Z",
-      "run": 47024216747,
-      "request_ids": [],
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:20:49Z",
+      "run": 47464486281,
+      "request_ids": [
+        "req_01m91zy2j4eb2sh91spbmkedb7",
+        "req_01m91zy2f2ex6aewabbs9m95je",
+        "req_01m91zz07semgb04kx9j66mqqm",
+        "req_01m91zzy1cemx9bv6z3cj5225k",
+        "req_01m9200vqee6hadryhyr9kw7x6",
+        "req_01m92016r5ef2s3q128s3cv89d"
+      ],
       "measured_on": "linux"
     },
     {
@@ -1591,17 +1634,20 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T02:31:20Z",
-      "run": 47016583741,
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:21:31Z",
+      "run": 47464486281,
       "request_ids": [
-        "req_01m8wvm5cqec1twstd8hpt1e1d"
+        "req_01m92024ycehn800sf4pdcdp0h",
+        "req_01m92024v6ebmsed0jqgbmzwb9",
+        "req_01m92032ehenwv23y2j605xg7n",
+        "req_01m92037keewb8ek2rrnmdqwhq"
       ],
       "measured_on": "linux"
     },
@@ -1679,20 +1725,16 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "qwen3.6-40b-uncensor",
       "model_revision": "qwen3.6-40b-uncensor-bc23dff6",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
+      "result": "fail",
+      "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-12-03T02:32:25Z",
-      "run": 47016583741,
-      "request_ids": [
-        "req_01m8wvxkyne11sfz9p6tf7hxzp",
-        "req_01m8wvxm2eera8r7s8c5qw6xq3",
-        "req_01m8wvxt7ve14vk3rx1q9hwwj8"
-      ],
+      "tested_at": "2026-12-05T02:25:46Z",
+      "run": 47464486281,
+      "request_ids": [],
       "measured_on": "linux"
     },
     {
@@ -1753,16 +1795,23 @@
     {
       "agent": "opencode",
       "agent_name": "OpenCode",
-      "agent_version": "2.4.4",
+      "agent_version": "2.4.5",
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
-      "gateway_code": null,
-      "tested_at": "2026-12-03T04:41:44Z",
-      "run": 47036365690,
-      "request_ids": [],
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T02:27:15Z",
+      "run": 47464486281,
+      "request_ids": [
+        "req_01m920b6d9eaetssm1q9mvc8s8",
+        "req_01m920b6d6ejj8z42jedsff7vf",
+        "req_01m920b6gdee0r4v42891fz3eq",
+        "req_01m920c418ecj8qqqsxks8q06k",
+        "req_01m920d1mseq7rna71ceh96d59",
+        "req_01m920dwbqehfvt3svc4tyvgan"
+      ],
       "measured_on": "linux"
     }
   ]
