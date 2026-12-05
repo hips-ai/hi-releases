@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 110,
-  "issued_at": "2026-12-05T12:00:01Z",
+  "sequence": 111,
+  "issued_at": "2026-12-05T12:31:08Z",
   "results": [
     {
       "agent": "claude",
@@ -1182,16 +1182,14 @@
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-05T11:59:53Z",
-      "run": 47517064478,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-05T12:31:08Z",
+      "run": 47519917854,
       "request_ids": [
-        "req_01m9313yc3e93972zwfd0h1ksg",
-        "req_01m9314wwseb3t787w2kw2yk0g",
-        "req_01m9315x93ek8atvw7qsdt6bh7",
-        "req_01m931658teg6t3qkar3vb3r4k"
+        "req_01m932ye42etdt1b5s7v3rrwte",
+        "req_01m932z6d2etn85h2062wqem46"
       ],
       "measured_on": "linux"
     },
