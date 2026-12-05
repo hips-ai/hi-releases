@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 109,
-  "issued_at": "2026-12-05T08:32:24Z",
+  "sequence": 110,
+  "issued_at": "2026-12-05T12:00:01Z",
   "results": [
     {
       "agent": "claude",
@@ -253,6 +253,61 @@
       "tested_at": "2026-12-05T03:02:01Z",
       "run": 47470426008,
       "request_ids": [],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.337",
+      "model": "ergo-1.0",
+      "model_revision": "ergo-1.0-1",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-05T11:58:24Z",
+      "run": 47517064478,
+      "request_ids": [
+        "req_01m9313jm1effbwczfyj08pqyz",
+        "req_01m9313mp1et8v22zdb723fvp3"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.174.0",
+      "model": "ergo-1.0",
+      "model_revision": "ergo-1.0-1",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-05T11:58:28Z",
+      "run": 47517064478,
+      "request_ids": [
+        "req_01m9313phye2vb9natayx54rq5",
+        "req_01m9313sn8et7vw6qgttpycxth"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.4.5",
+      "model": "ergo-1.0",
+      "model_revision": "ergo-1.0-1",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-05T11:58:32Z",
+      "run": 47517064478,
+      "request_ids": [
+        "req_01m9313vdjec2vzf9cynbry6zr",
+        "req_01m9313vgkerqb94481f4c3rgn",
+        "req_01m9313whtecntga3pe7kw1pty"
+      ],
       "measured_on": "linux"
     },
     {
@@ -1123,17 +1178,20 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.332",
+      "agent_version": "2.1.337",
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-11-25T20:22:27Z",
-      "run": 45693145836,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-05T11:59:53Z",
+      "run": 47517064478,
       "request_ids": [
-        "req_01m8a5zdtnevja6wanm67mdqyr"
+        "req_01m9313yc3e93972zwfd0h1ksg",
+        "req_01m9314wwseb3t787w2kw2yk0g",
+        "req_01m9315x93ek8atvw7qsdt6bh7",
+        "req_01m931658teg6t3qkar3vb3r4k"
       ],
       "measured_on": "linux"
     },
