@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 112,
-  "issued_at": "2026-12-05T20:28:43Z",
+  "sequence": 113,
+  "issued_at": "2026-12-06T12:30:04Z",
   "results": [
     {
       "agent": "claude",
@@ -253,61 +253,6 @@
       "tested_at": "2026-12-05T03:02:01Z",
       "run": 47470426008,
       "request_ids": [],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "claude",
-      "agent_name": "Claude Code",
-      "agent_version": "2.1.337",
-      "model": "ergo-1.0",
-      "model_revision": "ergo-1.0-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-05T11:58:24Z",
-      "run": 47517064478,
-      "request_ids": [
-        "req_01m9313jm1effbwczfyj08pqyz",
-        "req_01m9313mp1et8v22zdb723fvp3"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "codex",
-      "agent_name": "Codex",
-      "agent_version": "0.174.0",
-      "model": "ergo-1.0",
-      "model_revision": "ergo-1.0-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-05T11:58:28Z",
-      "run": 47517064478,
-      "request_ids": [
-        "req_01m9313phye2vb9natayx54rq5",
-        "req_01m9313sn8et7vw6qgttpycxth"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "opencode",
-      "agent_name": "OpenCode",
-      "agent_version": "2.4.5",
-      "model": "ergo-1.0",
-      "model_revision": "ergo-1.0-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-05T11:58:32Z",
-      "run": 47517064478,
-      "request_ids": [
-        "req_01m9313vdjec2vzf9cynbry6zr",
-        "req_01m9313vgkerqb94481f4c3rgn",
-        "req_01m9313whtecntga3pe7kw1pty"
-      ],
       "measured_on": "linux"
     },
     {
