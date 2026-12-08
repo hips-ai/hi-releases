@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 53,
-  "issued_at": "2026-12-08T13:05:37Z",
+  "sequence": 54,
+  "issued_at": "2026-12-08T20:48:30Z",
   "agents": {
     "aider": [
       {
@@ -853,23 +853,23 @@
       {
         "first": "0.26.9",
         "last": "0.29.6",
-        "measured": "capture tests of each release in run 47866608632, 2026-12-07, on macOS arm64",
-        "platforms": [
-          "macos"
-        ]
-      },
-      {
-        "first": "0.26.9",
-        "last": "0.29.6",
         "measured": "capture tests of each release in run 47866608632, 2026-12-07, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
+        "first": "0.26.9",
+        "last": "0.29.7",
+        "measured": "capture tests of each release in run 48153721558, 2026-12-08, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
         "first": "0.27.2",
-        "last": "0.29.6",
-        "measured": "capture tests of each release in run 47866608632, 2026-12-07, on Windows x64",
+        "last": "0.29.7",
+        "measured": "capture tests of each release in run 48153721558, 2026-12-08, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -963,6 +963,16 @@
           "windows"
         ],
         "what": "Every account on this PC and anonymous logons can read its daemon's pipe."
+      }
+    ],
+    "qwen": [
+      {
+        "release": "0.29.7",
+        "measured": "capture tests of each release in run 48153721558, 2026-12-08, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "It printed version sudo: preserving the entire environment is not supported."
       }
     ]
   }
