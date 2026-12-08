@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 116,
-  "issued_at": "2026-12-08T02:58:29Z",
+  "sequence": 117,
+  "issued_at": "2026-12-08T03:57:30Z",
   "results": [
     {
       "agent": "claude",
@@ -262,13 +262,14 @@
       "model": "ergo-1.0",
       "model_revision": "ergo-1.0-1",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-08T01:57:54Z",
-      "run": 47966731554,
+      "tested_at": "2026-12-08T03:57:30Z",
+      "run": 47982695073,
       "request_ids": [
-        "req_01m99nxxbeeh18kgkg9ncd1brr"
+        "req_01m99ws69be20vcj225s9x3xvv",
+        "req_01m99ws86jepbtk5p1a2mhrwde"
       ],
       "measured_on": "linux"
     },
