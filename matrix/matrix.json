@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 56,
-  "issued_at": "2026-12-09T04:50:20Z",
+  "sequence": 57,
+  "issued_at": "2026-12-09T08:50:54Z",
   "agents": {
     "aider": [
       {
@@ -718,24 +718,24 @@
     "opencode": [
       {
         "first": "2.2.5",
-        "last": "2.4.6",
-        "measured": "capture tests of each release in run 48019963010, 2026-12-08, on macOS arm64",
+        "last": "2.5.0",
+        "measured": "capture tests of each release in run 48261898507, 2026-12-09, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.2.6",
-        "last": "2.4.6",
-        "measured": "capture tests of each release in run 48019963010, 2026-12-08, on Linux x64",
+        "last": "2.5.0",
+        "measured": "capture tests of each release in run 48261898507, 2026-12-09, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "2.2.7",
-        "last": "2.4.6",
-        "measured": "capture tests of each release in run 48019963010, 2026-12-08, on Windows x64",
+        "last": "2.5.0",
+        "measured": "capture tests of each release in run 48261898507, 2026-12-09, on Windows x64",
         "platforms": [
           "windows"
         ]
