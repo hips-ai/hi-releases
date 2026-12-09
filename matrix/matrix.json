@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 54,
-  "issued_at": "2026-12-08T20:48:30Z",
+  "sequence": 55,
+  "issued_at": "2026-12-09T01:03:06Z",
   "agents": {
     "aider": [
       {
@@ -41,25 +41,25 @@
       {
         "first": "2.1.337",
         "last": "2.1.339",
-        "measured": "capture tests of each release in run 47956167881, 2026-12-08, on Windows x64",
+        "measured": "capture tests of each release in run 47956167881, 2026-12-08, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "2.1.337",
+        "last": "2.1.340",
+        "measured": "capture tests of each release in run 48198631864, 2026-12-09, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.339",
-        "measured": "capture tests of each release in run 47956167881, 2026-12-08, on macOS arm64",
+        "last": "2.1.340",
+        "measured": "capture tests of each release in run 48198631864, 2026-12-09, on macOS arm64",
         "platforms": [
           "macos"
-        ]
-      },
-      {
-        "first": "2.1.337",
-        "last": "2.1.339",
-        "measured": "capture tests of each release in run 47956167881, 2026-12-08, on Linux x64",
-        "platforms": [
-          "linux"
         ]
       }
     ],
@@ -847,6 +847,14 @@
         "platforms": [
           "macos"
         ]
+      },
+      {
+        "first": "0.10.8",
+        "last": "0.10.8",
+        "measured": "capture tests of each release in run 48198631864, 2026-12-09, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
       }
     ],
     "qwen": [
@@ -901,6 +909,14 @@
           "windows"
         ],
         "what": "Capture test claude_code_s_1m_tier_gives_each_row_its_window failed: no turn of the conversation reached the stand-in."
+      },
+      {
+        "release": "2.1.340",
+        "measured": "capture tests of each release in run 48198631864, 2026-12-09, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "It printed version sudo: preserving the entire environment is not supported."
       }
     ],
     "hermes": [
@@ -959,6 +975,22 @@
       {
         "release": "0.10.7",
         "measured": "capture tests of each release in run 46648566165, 2026-12-01, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Every account on this PC and anonymous logons can read its daemon's pipe."
+      },
+      {
+        "release": "0.10.8",
+        "measured": "capture tests of each release in run 48198631864, 2026-12-09, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "It printed version sudo: preserving the entire environment is not supported."
+      },
+      {
+        "release": "0.10.8",
+        "measured": "capture tests of each release in run 48198631864, 2026-12-09, on Windows x64",
         "platforms": [
           "windows"
         ],
