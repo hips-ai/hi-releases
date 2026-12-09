@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 55,
-  "issued_at": "2026-12-09T01:03:06Z",
+  "sequence": 56,
+  "issued_at": "2026-12-09T04:50:20Z",
   "agents": {
     "aider": [
       {
@@ -92,8 +92,8 @@
     "codex": [
       {
         "first": "0.162.1",
-        "last": "0.174.0",
-        "measured": "capture tests of each release in run 47266669872, 2026-12-04, on macOS arm64",
+        "last": "0.175.0",
+        "measured": "capture tests of each release in run 48229238552, 2026-12-09, on macOS arm64",
         "platforms": [
           "macos"
         ]
@@ -108,8 +108,8 @@
       },
       {
         "first": "0.167.1",
-        "last": "0.174.0",
-        "measured": "capture tests of each release in run 47266669872, 2026-12-04, on Windows x64",
+        "last": "0.175.0",
+        "measured": "capture tests of each release in run 48229238552, 2026-12-09, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -913,6 +913,16 @@
       {
         "release": "2.1.340",
         "measured": "capture tests of each release in run 48198631864, 2026-12-09, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "It printed version sudo: preserving the entire environment is not supported."
+      }
+    ],
+    "codex": [
+      {
+        "release": "0.175.0",
+        "measured": "capture tests of each release in run 48229238552, 2026-12-09, on Linux x64",
         "platforms": [
           "linux"
         ],
