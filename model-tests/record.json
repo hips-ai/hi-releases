@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 133,
-  "issued_at": "2026-12-09T09:20:16Z",
+  "sequence": 134,
+  "issued_at": "2026-12-09T12:51:13Z",
   "results": [
     {
       "agent": "claude",
@@ -1564,16 +1564,15 @@
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-09T09:15:28Z",
-      "run": 48265759740,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-09T12:44:28Z",
+      "run": 48303445332,
       "request_ids": [
-        "req_01m9d1b3zpe1c8b1jd7qsvjm9e",
-        "req_01m9d1b3wheddarfntvf4x71vp",
-        "req_01m9d1c1spe62913ch09srp0n5",
-        "req_01m9d1c31de5c850et2r0zwrrq"
+        "req_01m9dda600e07bnhbwcyvjzeex",
+        "req_01m9dda626ecaawc1301815mgc",
+        "req_01m9ddaw8gexs9g7mhb4k1gaqr"
       ],
       "measured_on": "linux"
     },
@@ -1697,16 +1696,15 @@
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-09T09:18:21Z",
-      "run": 48265759740,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-09T12:46:08Z",
+      "run": 48303445332,
       "request_ids": [
-        "req_01m9d1fwvrem8a33h5g019z16c",
-        "req_01m9d1fwzbe7g8gfw53rhjrdp2",
-        "req_01m9d1ge2befptprb17rzrw502",
-        "req_01m9d1hbsveyb8m2en6t3692e8"
+        "req_01m9ddd8afeq7szbvbmg1v43c1",
+        "req_01m9ddd8bde58rayv8apy25pdy",
+        "req_01m9dddtf6ewbv3jm262rn4r3g"
       ],
       "measured_on": "linux"
     },
@@ -1788,15 +1786,13 @@
       "model": "qwen3.6-40b-uncensor",
       "model_revision": "qwen3.6-40b-uncensor-bc23dff6",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "fail",
+      "reason": "timeout",
       "gateway_code": null,
-      "tested_at": "2026-12-09T09:18:45Z",
-      "run": 48265759740,
+      "tested_at": "2026-12-09T12:50:24Z",
+      "run": 48303445332,
       "request_ids": [
-        "req_01m9d1hhcaef3b6cgs02pd9f7b",
-        "req_01m9d1hhf6espasfzwwxzscq0e",
-        "req_01m9d1j82qe0rva00kv5trzgxy"
+        "req_01m9dde2fgex3v6xwqa24dhg9y"
       ],
       "measured_on": "linux"
     },
