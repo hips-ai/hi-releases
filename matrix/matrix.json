@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 60,
-  "issued_at": "2026-12-10T16:51:00Z",
+  "sequence": 61,
+  "issued_at": "2026-12-10T20:47:19Z",
   "agents": {
     "aider": [
       {
@@ -312,6 +312,22 @@
         "first": "1.62.0",
         "last": "1.62.0",
         "measured": "capture tests of each release in run 47866608632, 2026-12-07, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "1.63.0",
+        "last": "1.63.0",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "1.63.0",
+        "last": "1.63.0",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on macOS arm64",
         "platforms": [
           "macos"
         ]
@@ -876,24 +892,24 @@
       },
       {
         "first": "0.26.9",
-        "last": "0.29.8",
-        "measured": "capture tests of each release in run 48398222545, 2026-12-09, on macOS arm64",
+        "last": "0.29.9",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.27.2",
-        "last": "0.29.8",
-        "measured": "capture tests of each release in run 48398222545, 2026-12-09, on Windows x64",
+        "last": "0.29.9",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.29.8",
-        "last": "0.29.8",
-        "measured": "capture tests of each release in run 48398222545, 2026-12-09, on Linux x64",
+        "last": "0.29.9",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -943,6 +959,30 @@
           "linux"
         ],
         "what": "It printed version sudo: preserving the entire environment is not supported."
+      },
+      {
+        "release": "0.176.0",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "Capture test codex_sends_what_hi_s_plan_says failed: the Responses route would refuse."
+      },
+      {
+        "release": "0.176.0",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on macOS arm64",
+        "platforms": [
+          "macos"
+        ],
+        "what": "Capture test codex_sends_what_hi_s_plan_says failed: the Responses route would refuse."
+      },
+      {
+        "release": "0.176.0",
+        "measured": "capture tests of each release in run 48640242387, 2026-12-10, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test codex_sends_what_hi_s_plan_says failed: the Responses route would refuse."
       }
     ],
     "hermes": [
