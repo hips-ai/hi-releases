@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 146,
-  "issued_at": "2026-12-10T00:57:27Z",
+  "sequence": 147,
+  "issued_at": "2026-12-10T04:37:23Z",
   "results": [
     {
       "agent": "claude",
@@ -247,17 +247,15 @@
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "fail",
+      "reason": "no_tool_call",
       "gateway_code": null,
-      "tested_at": "2026-12-09T20:59:31Z",
-      "run": 48403477794,
+      "tested_at": "2026-12-10T04:34:50Z",
+      "run": 48472769896,
       "request_ids": [
-        "req_01m9e9kxr3e9pa8vs7sc27b0r9",
-        "req_01m9e9kxrgedxbc66q1q8q05ev",
-        "req_01m9e9kxyce8e824akbwzendxs",
-        "req_01m9e9mve6ez3ady11ke13j32z",
-        "req_01m9e9nby8ebqbd6k6dctqz4am"
+        "req_01m9f3nbvve01tdgqtr1t7rx1r",
+        "req_01m9f3nbw0ettvfrdwvqqcm5pj",
+        "req_01m9f3pqmreqk8vtep752ghr2k"
       ],
       "measured_on": "linux"
     },
@@ -1261,15 +1259,18 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-12-09T22:59:04Z",
-      "run": 48425543676,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "context_length_exceeded",
+      "tested_at": "2026-12-10T04:37:23Z",
+      "run": 48472769896,
       "request_ids": [
-        "req_01m9egft9dej5agfs7ja2thw4j",
-        "req_01m9egftddegxamt60s7aanzad",
-        "req_01m9egft5tevcsftkgkynvrfjj"
+        "req_01m9f3q3v6exg85q90d2dk6kf6",
+        "req_01m9f3q3xre0jrahk0pv18ze83",
+        "req_01m9f3q3rpevntk88tx9sj2gs0",
+        "req_01m9f3r1gxex6s7w74fznq39t1",
+        "req_01m9f3ryzyez5r4t99ra1m5w7m",
+        "req_01m9f3swp3efbr1tjtcpyz9rwa"
       ],
       "measured_on": "linux"
     },
