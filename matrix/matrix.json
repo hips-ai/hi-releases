@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 58,
-  "issued_at": "2026-12-09T20:52:07Z",
+  "sequence": 59,
+  "issued_at": "2026-12-10T01:10:12Z",
   "agents": {
     "aider": [
       {
@@ -126,8 +126,8 @@
     "crush": [
       {
         "first": "0.100.0",
-        "last": "0.104.0",
-        "measured": "capture tests of each release in run 46783227787, 2026-12-02, on Windows x64",
+        "last": "0.105.0",
+        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -726,8 +726,8 @@
     "opencode": [
       {
         "first": "2.2.5",
-        "last": "2.5.0",
-        "measured": "capture tests of each release in run 48261898507, 2026-12-09, on macOS arm64",
+        "last": "2.5.1",
+        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on macOS arm64",
         "platforms": [
           "macos"
         ]
@@ -752,24 +752,24 @@
     "pi": [
       {
         "first": "1.5.0",
-        "last": "1.8.0",
-        "measured": "capture tests of each release in run 47108086173, 2026-12-03, on macOS arm64",
+        "last": "1.9.0",
+        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "1.5.0",
-        "last": "1.8.0",
-        "measured": "capture tests of each release in run 47108086173, 2026-12-03, on Linux x64",
+        "last": "1.9.0",
+        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "1.5.2",
-        "last": "1.8.0",
-        "measured": "capture tests of each release in run 47108086173, 2026-12-03, on Windows x64",
+        "last": "1.9.0",
+        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on Windows x64",
         "platforms": [
           "windows"
         ]
