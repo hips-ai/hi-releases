@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 152,
-  "issued_at": "2026-12-10T16:33:05Z",
+  "sequence": 153,
+  "issued_at": "2026-12-10T20:30:16Z",
   "results": [
     {
       "agent": "claude",
@@ -1149,17 +1149,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.332",
+      "agent_version": "2.1.341",
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-11-25T20:22:23Z",
-      "run": 45693145836,
+      "tested_at": "2026-12-10T20:29:01Z",
+      "run": 48640242387,
       "request_ids": [
-        "req_01m8a5zahnev0vchfc0wmhz60k"
+        "req_01m9gt9x8xe7qat1yh4h7z197k",
+        "req_01m9gta7t2e28b55nh8ch94hz8"
       ],
       "measured_on": "linux"
     },
@@ -1250,6 +1251,24 @@
         "req_01m9eam49peb3b4e0br7s0gmec",
         "req_01m9eam5gfez8v69k8y1hcsbbv",
         "req_01m9eam45yexgvq6t2x60ha3bn"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.341",
+      "model": "muse-glimmer-30b",
+      "model_revision": "muse-glimmer-30b-1297fd7d",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-10T20:29:10Z",
+      "run": 48640242387,
+      "request_ids": [
+        "req_01m9gta97xe18vhww3bdv3mnce",
+        "req_01m9gtafn4ez6aeejzefbj3q21"
       ],
       "measured_on": "linux"
     },
@@ -1830,15 +1849,14 @@
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-10T16:33:05Z",
-      "run": 48593421111,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-10T20:30:16Z",
+      "run": 48640242387,
       "request_ids": [
-        "req_01m9gcs1m7en3bjgvf8pyftzhf",
-        "req_01m9gct0vnevqbny1vj61zefjs",
-        "req_01m9gct6d9epe870tceckh6qkq"
+        "req_01m9gtbqd9ed5b3h2xnnd9kkmy",
+        "req_01m9gtcg97e8waxqqsh84zfa8b"
       ],
       "measured_on": "linux"
     },
