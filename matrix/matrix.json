@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 61,
-  "issued_at": "2026-12-10T20:47:19Z",
+  "sequence": 62,
+  "issued_at": "2026-12-11T01:28:30Z",
   "agents": {
     "aider": [
       {
@@ -48,24 +48,24 @@
       },
       {
         "first": "2.1.337",
-        "last": "2.1.341",
-        "measured": "capture tests of each release in run 48398222545, 2026-12-09, on Windows x64",
+        "last": "2.1.345",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.341",
-        "measured": "capture tests of each release in run 48398222545, 2026-12-09, on macOS arm64",
+        "last": "2.1.345",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.341",
-        "last": "2.1.341",
-        "measured": "capture tests of each release in run 48398222545, 2026-12-09, on Linux x64",
+        "last": "2.1.345",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -711,6 +711,30 @@
         "platforms": [
           "windows"
         ]
+      },
+      {
+        "first": "1.0.1",
+        "last": "1.0.1",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "1.0.1",
+        "last": "1.0.1",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "1.0.1",
+        "last": "1.0.1",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Windows x64",
+        "platforms": [
+          "windows"
+        ]
       }
     ],
     "kilo": [
@@ -768,24 +792,24 @@
     "pi": [
       {
         "first": "1.5.0",
-        "last": "1.9.0",
-        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on macOS arm64",
+        "last": "1.9.1",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "1.5.0",
-        "last": "1.9.0",
-        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on Linux x64",
+        "last": "1.9.1",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "1.5.2",
-        "last": "1.9.0",
-        "measured": "capture tests of each release in run 48443417176, 2026-12-10, on Windows x64",
+        "last": "1.9.1",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -979,6 +1003,30 @@
       {
         "release": "0.176.0",
         "measured": "capture tests of each release in run 48640242387, 2026-12-10, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test codex_sends_what_hi_s_plan_says failed: the Responses route would refuse."
+      },
+      {
+        "release": "0.177.0",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "Capture test codex_sends_what_hi_s_plan_says failed: the Responses route would refuse."
+      },
+      {
+        "release": "0.177.0",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on macOS arm64",
+        "platforms": [
+          "macos"
+        ],
+        "what": "Capture test codex_sends_what_hi_s_plan_says failed: the Responses route would refuse."
+      },
+      {
+        "release": "0.177.0",
+        "measured": "capture tests of each release in run 48685091936, 2026-12-11, on Windows x64",
         "platforms": [
           "windows"
         ],
