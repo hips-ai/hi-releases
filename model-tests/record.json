@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 153,
-  "issued_at": "2026-12-10T20:30:16Z",
+  "sequence": 154,
+  "issued_at": "2026-12-11T00:52:24Z",
   "results": [
     {
       "agent": "claude",
@@ -1296,17 +1296,15 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-10T16:32:25Z",
-      "run": 48593421111,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-11T00:51:50Z",
+      "run": 48685091936,
       "request_ids": [
-        "req_01m9gcpz4re2vbzn5amebrfg31",
-        "req_01m9gcpz2eenfb4rbk03zq228a",
-        "req_01m9gcqwtee4ctkc29andp7751",
-        "req_01m9gcrtg5eksvwsxsbjtnhnvc",
-        "req_01m9gcrxppe2ktkjw8wk5g15wd"
+        "req_01m9h9ax74evxr5dq2q1456ynr",
+        "req_01m9h9axa6emgva81abx7vrjqz",
+        "req_01m9h9bc5sezkv81jwcc9tae2z"
       ],
       "measured_on": "linux"
     },
@@ -1415,6 +1413,24 @@
         "req_01m7bsh613eaw818ksdacxfm7c",
         "req_01m7bsh649ejwbr6bzdqfges1b",
         "req_01m7bsh64deajbnrbehqeja8ej"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.341",
+      "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
+      "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
+      "pool": "certified",
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-11T00:52:24Z",
+      "run": 48685091936,
+      "request_ids": [
+        "req_01m9h9bggbe1z9pbsf1wdjn3e5",
+        "req_01m9h9cgc2ede8k43kahfac3y9"
       ],
       "measured_on": "linux"
     },
