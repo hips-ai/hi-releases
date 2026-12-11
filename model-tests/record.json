@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 156,
-  "issued_at": "2026-12-11T02:58:37Z",
+  "sequence": 157,
+  "issued_at": "2026-12-11T16:59:02Z",
   "results": [
     {
       "agent": "claude",
@@ -274,61 +274,6 @@
         "req_01m9f3nbvve01tdgqtr1t7rx1r",
         "req_01m9f3nbw0ettvfrdwvqqcm5pj",
         "req_01m9f3pqmreqk8vtep752ghr2k"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "claude",
-      "agent_name": "Claude Code",
-      "agent_version": "2.1.345",
-      "model": "ergo-1.0",
-      "model_revision": "ergo-1.0-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-11T01:58:42Z",
-      "run": 48694291667,
-      "request_ids": [
-        "req_01m9hd5raeekt9h9hjba0mmays",
-        "req_01m9hd5tzbe98sw2q7jbx1ewks"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "codex",
-      "agent_name": "Codex",
-      "agent_version": "0.174.0",
-      "model": "ergo-1.0",
-      "model_revision": "ergo-1.0-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-07T11:58:39Z",
-      "run": 47815087343,
-      "request_ids": [
-        "req_01m985xgmbeb2bmk5ch0f7rns6",
-        "req_01m985xhncehnt1msv84h47d39"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "opencode",
-      "agent_name": "OpenCode",
-      "agent_version": "2.5.1",
-      "model": "ergo-1.0",
-      "model_revision": "ergo-1.0-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-09T21:00:07Z",
-      "run": 48403477794,
-      "request_ids": [
-        "req_01m9e9nj6ee97vnwmz2c3nxgq0",
-        "req_01m9e9njaaebmsk2a385frxspr",
-        "req_01m9e9nkfhe6d9bx4whdc7grz6"
       ],
       "measured_on": "linux"
     },
@@ -1258,18 +1203,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.341",
+      "agent_version": "2.1.345",
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-10T20:29:10Z",
-      "run": 48640242387,
+      "tested_at": "2026-12-11T16:59:01Z",
+      "run": 48830883172,
       "request_ids": [
-        "req_01m9gta97xe18vhww3bdv3mnce",
-        "req_01m9gtafn4ez6aeejzefbj3q21"
+        "req_01m9k0p4n5e5z80vrbqe7nbbkb",
+        "req_01m9k0pb16efatvtap9h92amr2"
       ],
       "measured_on": "linux"
     },
