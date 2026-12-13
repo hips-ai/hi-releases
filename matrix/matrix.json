@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 64,
-  "issued_at": "2026-12-12T22:45:56Z",
+  "sequence": 65,
+  "issued_at": "2026-12-13T03:12:02Z",
   "agents": {
     "aider": [
       {
@@ -1114,35 +1114,43 @@
       },
       {
         "release": "0.176.0",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on Windows x64, measured again by hand",
+        "measured": "capture tests of each release in run 49058427318, 2026-12-13, on Windows x64, measured again by hand",
         "platforms": [
           "windows"
         ],
-        "what": "Capture test codex_sends_what_hi_s_plan_says failed."
+        "what": "Capture test codex_with_its_vendor_traffic_kept failed."
       },
       {
         "release": "0.177.0",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on Windows x64, measured again by hand",
+        "measured": "capture tests of each release in run 49058427318, 2026-12-13, on Windows x64, measured again by hand",
         "platforms": [
           "windows"
         ],
-        "what": "Capture test codex_sends_what_hi_s_plan_says failed."
+        "what": "Capture test codex_with_its_vendor_traffic_kept failed."
       },
       {
         "release": "0.177.1",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on Windows x64, measured again by hand",
+        "measured": "capture tests of each release in run 49058427318, 2026-12-13, on Windows x64, measured again by hand",
         "platforms": [
           "windows"
         ],
-        "what": "Capture test codex_sends_what_hi_s_plan_says failed."
+        "what": "Capture test codex_with_its_vendor_traffic_kept failed."
       },
       {
         "release": "0.177.3",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on Windows x64",
+        "measured": "capture tests of each release in run 49058427318, 2026-12-13, on Windows x64, measured again by hand",
         "platforms": [
           "windows"
         ],
-        "what": "Capture test codex_sends_what_hi_s_plan_says failed."
+        "what": "Capture test codex_with_its_vendor_traffic_kept failed."
+      },
+      {
+        "release": "0.177.4",
+        "measured": "capture tests of each release in run 49058427318, 2026-12-13, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test codex_with_its_vendor_traffic_kept failed."
       }
     ],
     "hermes": [
