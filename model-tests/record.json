@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 160,
-  "issued_at": "2026-12-13T02:56:43Z",
+  "sequence": 161,
+  "issued_at": "2026-12-13T04:37:11Z",
   "results": [
     {
       "agent": "claude",
@@ -248,15 +248,14 @@
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-13T02:52:17Z",
-      "run": 49058427318,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-13T04:36:20Z",
+      "run": 49067344944,
       "request_ids": [
-        "req_01m9pn0c22emcvfmkg5e42veqa",
-        "req_01m9pn19y4ecqrdsqw8ncgfg4q",
-        "req_01m9pn1cvnee9b5shycqn2dhza"
+        "req_01m9ptzwbceykawb6bcmnmrz0a",
+        "req_01m9ptzyrhe0nsp23z46h8z244"
       ],
       "measured_on": "linux"
     },
