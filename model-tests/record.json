@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 165,
-  "issued_at": "2026-12-15T17:15:00Z",
+  "sequence": 166,
+  "issued_at": "2026-12-16T04:34:55Z",
   "results": [
     {
       "agent": "claude",
@@ -776,15 +776,14 @@
       "model": "gpt-oss-20b",
       "model_revision": "gpt-oss-20b-6cee5e81",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-15T17:06:24Z",
-      "run": 49596159409,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-16T04:32:06Z",
+      "run": 49718640580,
       "request_ids": [
-        "req_01m9xanr3we0p86nmnvwxxm9h4",
-        "req_01m9xapqzyefa9d78bgxhnek2y",
-        "req_01m9xapsrsepssvxa3gk4thy0z"
+        "req_01m9yhya5je8grzsb6zk37pwj0",
+        "req_01m9yhybx6ecas5masy2kgmebs"
       ],
       "measured_on": "linux"
     },
@@ -1478,21 +1477,19 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.337",
+      "agent_version": "2.1.347",
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
       "result": "fail",
       "reason": "gateway_refused",
       "gateway_code": "model_loading",
-      "tested_at": "2026-12-05T20:28:43Z",
-      "run": 47565284337,
+      "tested_at": "2026-12-16T04:32:55Z",
+      "run": 49718640580,
       "request_ids": [
-        "req_01m93y59nye409x8qtcnyvckz2",
-        "req_01m93y6eh5exyby3fpzqxjm13g",
-        "req_01m93y7jdpeaere4zhdap3xnc6",
-        "req_01m93y8qnfetg9r1tahmsmj0ry",
-        "req_01m93y9h8zee1thxax9gymz0jw"
+        "req_01m9yhydacedz9rt3h2tg3ccyk",
+        "req_01m9yhzgtpegyvj6qm9rmx0xrk",
+        "req_01m9yhzvh4exka67whxvwdm4cq"
       ],
       "measured_on": "linux"
     },
