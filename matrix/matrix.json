@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 67,
-  "issued_at": "2026-12-15T05:13:27Z",
+  "sequence": 68,
+  "issued_at": "2026-12-16T04:48:16Z",
   "agents": {
     "aider": [
       {
@@ -48,24 +48,24 @@
       },
       {
         "first": "2.1.337",
-        "last": "2.1.347",
-        "measured": "capture tests of each release in run 49464331287, 2026-12-15, on Windows x64",
+        "last": "2.1.348",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.347",
-        "measured": "capture tests of each release in run 49464331287, 2026-12-15, on macOS arm64",
+        "last": "2.1.348",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.341",
-        "last": "2.1.347",
-        "measured": "capture tests of each release in run 49464331287, 2026-12-15, on Linux x64",
+        "last": "2.1.348",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -164,18 +164,26 @@
       },
       {
         "first": "0.177.3",
-        "last": "0.177.4",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on Linux x64",
+        "last": "0.178.0",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "0.177.3",
+        "last": "0.178.0",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
-        "first": "0.177.3",
-        "last": "0.177.4",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on macOS arm64",
+        "first": "0.178.0",
+        "last": "0.178.0",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
         "platforms": [
-          "macos"
+          "windows"
         ]
       }
     ],
@@ -954,16 +962,16 @@
       },
       {
         "first": "7.8.27",
-        "last": "7.8.40",
-        "measured": "capture tests of each release in run 46011794891, 2026-11-27, on macOS arm64",
+        "last": "7.9.0",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "7.8.27",
-        "last": "7.8.40",
-        "measured": "capture tests of each release in run 46011794891, 2026-11-27, on Linux x64",
+        "last": "7.9.0",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -1122,24 +1130,24 @@
       },
       {
         "first": "0.26.9",
-        "last": "0.30.0",
-        "measured": "capture tests of each release in run 49213746601, 2026-12-14, on macOS arm64",
+        "last": "0.30.3",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.27.2",
-        "last": "0.30.0",
-        "measured": "capture tests of each release in run 49213746601, 2026-12-14, on Windows x64",
+        "last": "0.30.3",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.29.8",
-        "last": "0.30.0",
-        "measured": "capture tests of each release in run 49213746601, 2026-12-14, on Linux x64",
+        "last": "0.30.3",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -1245,6 +1253,16 @@
         "platforms": [
           "macos"
         ]
+      }
+    ],
+    "kilo": [
+      {
+        "release": "7.8.43",
+        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test kilo_ignores_a_hostile_project_configuration failed."
       }
     ],
     "prime-agent": [
