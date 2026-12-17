@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 68,
-  "issued_at": "2026-12-16T04:48:16Z",
+  "sequence": 69,
+  "issued_at": "2026-12-17T05:11:05Z",
   "agents": {
     "aider": [
       {
@@ -48,24 +48,24 @@
       },
       {
         "first": "2.1.337",
-        "last": "2.1.348",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
+        "last": "2.1.351",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.348",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
+        "last": "2.1.351",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.341",
-        "last": "2.1.348",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
+        "last": "2.1.351",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -300,6 +300,33 @@
         "last": "0.3.0",
         "pre": "rc.2",
         "measured": "capture tests of each release in run 49464331287, 2026-12-15, on Windows x64",
+        "platforms": [
+          "windows"
+        ]
+      },
+      {
+        "first": "0.3.0",
+        "last": "0.3.0",
+        "pre": "rc.3",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "0.3.0",
+        "last": "0.3.0",
+        "pre": "rc.3",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "0.3.0",
+        "last": "0.3.0",
+        "pre": "rc.3",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -949,6 +976,30 @@
         "platforms": [
           "windows"
         ]
+      },
+      {
+        "first": "1.0.6",
+        "last": "1.0.6",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "1.0.6",
+        "last": "1.0.6",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "1.0.6",
+        "last": "1.0.6",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
+        "platforms": [
+          "windows"
+        ]
       }
     ],
     "kilo": [
@@ -1130,24 +1181,24 @@
       },
       {
         "first": "0.26.9",
-        "last": "0.30.3",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
+        "last": "0.30.5",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.27.2",
-        "last": "0.30.3",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
+        "last": "0.30.5",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.29.8",
-        "last": "0.30.3",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
+        "last": "0.30.5",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -1187,6 +1238,32 @@
           "linux"
         ],
         "what": "It printed version sudo: preserving the entire environment is not supported."
+      }
+    ],
+    "cline": [
+      {
+        "release": "3.0.77",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "Capture test cline_sends_hi_s_effort_at_default_and_high failed: Cline 3.0.77."
+      },
+      {
+        "release": "3.0.77",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
+        "platforms": [
+          "macos"
+        ],
+        "what": "Capture test cline_sends_hi_s_effort_at_default_and_high failed: Cline 3.0.77."
+      },
+      {
+        "release": "3.0.77",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test cline_sends_hi_s_effort_at_default_and_high failed: Cline 3.0.77."
       }
     ],
     "codex": [
@@ -1259,6 +1336,14 @@
       {
         "release": "7.8.43",
         "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test kilo_ignores_a_hostile_project_configuration failed."
+      },
+      {
+        "release": "7.8.44",
+        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
         "platforms": [
           "windows"
         ],
