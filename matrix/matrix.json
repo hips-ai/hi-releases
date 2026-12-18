@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 69,
-  "issued_at": "2026-12-17T05:11:05Z",
+  "sequence": 70,
+  "issued_at": "2026-12-18T04:50:35Z",
   "agents": {
     "aider": [
       {
@@ -48,24 +48,24 @@
       },
       {
         "first": "2.1.337",
-        "last": "2.1.351",
-        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
+        "last": "2.1.352",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.351",
-        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
+        "last": "2.1.352",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.341",
-        "last": "2.1.351",
-        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
+        "last": "2.1.352",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -164,24 +164,24 @@
       },
       {
         "first": "0.177.3",
-        "last": "0.178.0",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on macOS arm64",
+        "last": "0.179.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.177.3",
-        "last": "0.178.0",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Linux x64",
+        "last": "0.179.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "0.178.0",
-        "last": "0.178.0",
-        "measured": "capture tests of each release in run 49718640580, 2026-12-16, on Windows x64",
+        "last": "0.179.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -190,24 +190,24 @@
     "crush": [
       {
         "first": "0.100.0",
-        "last": "1.0.0",
-        "measured": "capture tests of each release in run 49032620205, 2026-12-12, on Windows x64",
+        "last": "1.1.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.100.0",
-        "last": "1.0.0",
-        "measured": "capture tests of each release in run 48593421111, 2026-12-10, on macOS arm64",
+        "last": "1.1.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.100.0",
-        "last": "1.0.0",
-        "measured": "capture tests of each release in run 48593421111, 2026-12-10, on Linux x64",
+        "last": "1.1.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -473,6 +473,22 @@
         "first": "1.63.0",
         "last": "1.63.0",
         "measured": "capture tests of each release in run 48640242387, 2026-12-10, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "1.64.0",
+        "last": "1.64.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "1.64.0",
+        "last": "1.64.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
         "platforms": [
           "macos"
         ]
@@ -1181,24 +1197,24 @@
       },
       {
         "first": "0.26.9",
-        "last": "0.30.5",
-        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on macOS arm64",
+        "last": "0.30.6",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.27.2",
-        "last": "0.30.5",
-        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Windows x64",
+        "last": "0.30.6",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.29.8",
-        "last": "0.30.5",
-        "measured": "capture tests of each release in run 49976062749, 2026-12-17, on Linux x64",
+        "last": "0.30.6",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -1348,6 +1364,40 @@
           "windows"
         ],
         "what": "Capture test kilo_ignores_a_hostile_project_configuration failed."
+      },
+      {
+        "release": "7.9.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test kilo_ignores_a_hostile_project_configuration failed."
+      }
+    ],
+    "opencode": [
+      {
+        "release": "2.6.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.0's first request is 6230 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
+      },
+      {
+        "release": "2.6.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
+        "platforms": [
+          "macos"
+        ],
+        "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.0's first request is 6269 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
+      },
+      {
+        "release": "2.6.0",
+        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.0's first request is 6258 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
       }
     ],
     "prime-agent": [
