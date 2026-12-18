@@ -1,41 +1,41 @@
 {
   "format": 1,
-  "sequence": 168,
-  "issued_at": "2026-12-17T17:10:50Z",
+  "sequence": 169,
+  "issued_at": "2026-12-18T17:20:35Z",
   "results": [
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "deepseek-v4-pro",
       "model_revision": "deepseek-v4-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T16:58:41Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T16:58:50Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f22afe6xrnk0bbphz8c28",
-        "req_01ma2f24qne1m92b5sxcbs4rch"
+        "req_01ma51f1kwek2txn5kpdgd6j5d",
+        "req_01ma51f3gcehqb621gatpq16hs"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "deepseek-v4-pro",
       "model_revision": "deepseek-v4-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T16:59:35Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T16:58:53Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwq1bjexdswc0db47y5cje",
-        "req_01m9zwq2jmeyyb43yvgdev4mvy"
+        "req_01ma51f5axew88n2237z3wwam2",
+        "req_01ma51f72ee7wvk2s71f4tamx8"
       ],
       "measured_on": "linux"
     },
@@ -61,36 +61,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "deepseek-v4-pro-0813",
       "model_revision": "deepseek-v4-pro-0813-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T16:58:45Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T16:58:57Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f261cezb829wbc9zw4jje",
-        "req_01ma2f27vdebksazypa23g95kg"
+        "req_01ma51f88tem1tm27c8kbkx4dk",
+        "req_01ma51fa86exaaazd08f95pqtg"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "deepseek-v4-pro-0813",
       "model_revision": "deepseek-v4-pro-0813-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T16:59:43Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T16:59:00Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwq7a8exx9s6my60kt1ykr",
-        "req_01m9zwq9tfevdsh0cza5jhnc2q"
+        "req_01ma51fbrtem791z6wzzyfhnkp",
+        "req_01ma51fdrhe229ymbvnzqa7ja2"
       ],
       "measured_on": "linux"
     },
@@ -116,36 +116,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "deepseek-v4.1-flash",
       "model_revision": "deepseek-v4.1-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T16:58:47Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T16:59:03Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f298xet2rk2dzw25yh3gb",
-        "req_01ma2f29zseyhr75hpkpje110k"
+        "req_01ma51ff3re129vhw917245dpx",
+        "req_01ma51fgc5eafsc54b3gjgfk5b"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "deepseek-v4.1-flash",
       "model_revision": "deepseek-v4.1-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T16:59:49Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T16:59:05Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwqfgge59tphhrhr3tk5g3",
-        "req_01m9zwqg1be26r70t4qwbht7yj"
+        "req_01ma51fht3eqktf1fsbdj5cagr",
+        "req_01ma51fjw7e6arpp3a5cnx86js"
       ],
       "measured_on": "linux"
     },
@@ -171,36 +171,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "deepseek-v4.1-flash-1017",
       "model_revision": "deepseek-v4.1-flash-1017-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T16:58:49Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T16:59:06Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f2b85e2r9kmarvhdaaz0c",
-        "req_01ma2f2c5pew89cas2bsn5entt"
+        "req_01ma51fkr3ek59eb0a44wey6e7",
+        "req_01ma51fmdhee4v8pr477e1zxb3"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "deepseek-v4.1-flash-1017",
       "model_revision": "deepseek-v4.1-flash-1017-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T16:59:54Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T16:59:09Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwqkp2e3787kd3k7qmh3ct",
-        "req_01m9zwqmedeh39pmsjjtdhr9tk"
+        "req_01ma51fnbbechtsqwkzgc7ttp0",
+        "req_01ma51fpeae588zxypxkyrgrqa"
       ],
       "measured_on": "linux"
     },
@@ -226,36 +226,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "deepseek-v4.1-flash-1214",
       "model_revision": "deepseek-v4.1-flash-1214-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T16:58:52Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T16:59:10Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f2djwe3e82q41p8zgsq7a",
-        "req_01ma2f2eqeepka4qw528wc9rrx"
+        "req_01ma51fq9nen3v56v701b6r9r0",
+        "req_01ma51fqw2ekdrxcpbvq565kty"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "deepseek-v4.1-flash-1214",
       "model_revision": "deepseek-v4.1-flash-1214-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T16:59:58Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T16:59:12Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwqqgseez8aermxc2v00c2",
-        "req_01m9zwqrkqee98ffxynq2s00pk"
+        "req_01ma51fry3ecv9zhs4h37znmk8",
+        "req_01ma51fsg4e4p8z752q0cztat6"
       ],
       "measured_on": "linux"
     },
@@ -281,36 +281,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T16:59:00Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T16:59:29Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f2g6neewvkjqm1v1713d0",
-        "req_01ma2f2p5kerxbjzjc3gp90xfh"
+        "req_01ma51ft9we288a7345qk7x4e0",
+        "req_01ma51ga6ref1rcnwc2ddcw6ta"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:01:00Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:00:27Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwrg9segdr82rm5tbg8szn",
-        "req_01m9zwsm15enfs1b43w2ynttds"
+        "req_01ma51gbjteacb0d6xhqx5b9gf",
+        "req_01ma51j1veey1tg1dcsw0sbg64"
       ],
       "measured_on": "linux"
     },
@@ -336,18 +336,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "gemma-4-31b-it",
       "model_revision": "gemma-4-31b-it-842da379",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:00:02Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:01:09Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f2qm4em19ec2s9gs61hyt",
-        "req_01ma2f3b92ed78f19bdfqykdbe"
+        "req_01ma51j49eep7s0hstkza2tk6z",
+        "req_01ma51kb9nej2aet1kx57mrtbw"
       ],
       "measured_on": "linux"
     },
@@ -371,18 +371,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "gemma-4-31b-it",
       "model_revision": "gemma-4-31b-it-842da379",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:02:05Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:01:14Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwvfzqe32vw9anrb0grcbr",
-        "req_01m9zwvmehe4x8ndydyhn0q63a"
+        "req_01ma51kd2eedg8nc7ksy3ewj1g",
+        "req_01ma51kggqedx81m7fcwa2v2jc"
       ],
       "measured_on": "linux"
     },
@@ -442,18 +442,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "gemma-4-e4b-it-8b",
       "model_revision": "gemma-4-e4b-it-8b-4ecc2ba6",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:00:07Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:01:20Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f4mzae4v9s4e5a2wr2gh4",
-        "req_01ma2f4q8we9zsd1ab1xsr7tbn"
+        "req_01ma51kj3xe0c9brh22zhsjt3q",
+        "req_01ma51knnkedcbxy7hk6s76hew"
       ],
       "measured_on": "linux"
     },
@@ -478,18 +478,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "gemma-4-e4b-it-8b",
       "model_revision": "gemma-4-e4b-it-8b-4ecc2ba6",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:02:31Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:01:30Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zww3qsed3s119p6nb5vzbz",
-        "req_01m9zwwbffe80rgrbpyhvhr190"
+        "req_01ma51kqdge759bgfjfd66cerz",
+        "req_01ma51ky9aeyxvpw3mb7cgcrym"
       ],
       "measured_on": "linux"
     },
@@ -553,36 +553,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "glm-5.3",
       "model_revision": "glm-5.3-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:00:09Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:01:32Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f4s1vedwtknp5mg17nh3n",
-        "req_01ma2f4szterfbbezpjc1na818"
+        "req_01ma51m12ter8vwwz2yvzhsw8b",
+        "req_01ma51m1y7ekn88ch6apappaqg"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "glm-5.3",
       "model_revision": "glm-5.3-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:02:41Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:01:34Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwwkjfe708zw4b8npjehpx",
-        "req_01m9zwwqbse88rfqbkg397va1t"
+        "req_01ma51m36vem6s4ra0csgyveg2",
+        "req_01ma51m48jekfbc4xve55dqeyr"
       ],
       "measured_on": "linux"
     },
@@ -608,36 +608,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "glm-5.3-flash",
       "model_revision": "glm-5.3-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:00:14Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:01:37Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f4v74eaksyxsr8nrkh6sg",
-        "req_01ma2f4xg2ezfa61rcrc7p3f59"
+        "req_01ma51m5ame1grrrrbdmhqt7nv",
+        "req_01ma51m6sceqhvz0qdgqv1bv8c"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "glm-5.3-flash",
       "model_revision": "glm-5.3-flash-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:02:48Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:01:40Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zwwwcbeans1z7s2g48gegg",
-        "req_01m9zwwy29e0krv5gvp66r2amh"
+        "req_01ma51m8akek3tfshza39p5nv5",
+        "req_01ma51m9sgeazt2e3hd0jkb0da"
       ],
       "measured_on": "linux"
     },
@@ -663,19 +663,19 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-17T17:01:05Z",
-      "run": 50107476089,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-18T17:02:56Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f50mhe4as8fber8xyg5a4",
-        "req_01ma2f6cyaeyy9gnv3yhaf474w",
-        "req_01ma2f6g0de18vm8magb57w4hj"
+        "req_01ma51mb8pefvr3ggzbebdd66g",
+        "req_01ma51mxpeeqcb6e72k740e9gm",
+        "req_01ma51nx0te2181skw3datspr3"
       ],
       "measured_on": "linux"
     },
@@ -699,18 +699,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:05:20Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:03:13Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zx1garecys4hmzfcnp93tb",
-        "req_01m9zx1jvyebyazgdnvax1fnhp"
+        "req_01ma51pnydefyvycvm84g7gc7j",
+        "req_01ma51q454enn9f646rvnz701t"
       ],
       "measured_on": "linux"
     },
@@ -771,18 +771,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "gpt-oss-20b",
       "model_revision": "gpt-oss-20b-6cee5e81",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:01:17Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:03:30Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f6j8mes08194yash0vrag",
-        "req_01ma2f6wg1ebhrpy9jekt7sx6p"
+        "req_01ma51q5zre54b0c6xd0nnkdnq",
+        "req_01ma51qfs9ekraav8rf1zty8d2"
       ],
       "measured_on": "linux"
     },
@@ -807,18 +807,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "gpt-oss-20b",
       "model_revision": "gpt-oss-20b-6cee5e81",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:05:26Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:03:38Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zx1qjdeyvrje6n66c5xz13",
-        "req_01m9zx1ryhenr8gev8qcjm80mz"
+        "req_01ma51qpnqenk83hbajpfdvjzp",
+        "req_01ma51qxd8e6wsme0kxkb7mnps"
       ],
       "measured_on": "linux"
     },
@@ -881,18 +881,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "granite-4.2-8b",
       "model_revision": "granite-4.2-8b-a7042144",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:01:51Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:05:05Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f6y2heratsbw1b10c6ngj",
-        "req_01ma2f7eyxe0cbpc0tqa5k1k27"
+        "req_01ma51qywhev5s6rvn6b0gabet",
+        "req_01ma51rpx0e5trk7g77vzzp7ts"
       ],
       "measured_on": "linux"
     },
@@ -917,18 +917,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "granite-4.2-8b",
       "model_revision": "granite-4.2-8b-a7042144",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:06:01Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:05:21Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zx2r7sec7b8t3k12qfnj0h",
-        "req_01m9zx2tc6eaes0tpnq2z9bfy9"
+        "req_01ma51tk53eadtrm4xm77tt4em",
+        "req_01ma51v07veb9tb0bfkf98tpzd"
       ],
       "measured_on": "linux"
     },
@@ -991,36 +991,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "huihui-qwen3.8-27b-abliterated",
       "model_revision": "huihui-qwen3.8-27b-abliterated-739e3c5b",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:02:30Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:06:01Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f7yqre0qvs5f2pjdn6fry",
-        "req_01ma2f92saet98jt7n3eyj1apd"
+        "req_01ma51v2pnewavq1ng3k68gtqx",
+        "req_01ma51w7rweg1tjrqxdc2kgrrt"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "huihui-qwen3.8-27b-abliterated",
       "model_revision": "huihui-qwen3.8-27b-abliterated-739e3c5b",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:06:28Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:06:06Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zx3g08exsvqer3yxdf0sr8",
-        "req_01m9zx3md4ey49cz3wkawjeb33"
+        "req_01ma51w9t1e6pred7t45pwrrf8",
+        "req_01ma51wd5zegrv0zbwrzt1yaa8"
       ],
       "measured_on": "linux"
     },
@@ -1045,36 +1045,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "kimi-k3.1-pro",
       "model_revision": "kimi-k3.1-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:02:34Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:06:11Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f94v7ejt8p1ktnrb6ge0a",
-        "req_01ma2f9785eydrkxajb2z6wn3d"
+        "req_01ma51wfgxev2vz0yfreee24hq",
+        "req_01ma51whv5ez3anqk5bdh39s2b"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "kimi-k3.1-pro",
       "model_revision": "kimi-k3.1-pro-1",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:10:25Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:06:15Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zx7vfye5eawdbj9pkjwz73",
-        "req_01m9zx8wksefd8b4ef5jhe80qk"
+        "req_01ma51wkmnejwve47cqq9q4ewr",
+        "req_01ma51wp4sehd824fy5fdsq8w6"
       ],
       "measured_on": "linux"
     },
@@ -1096,36 +1096,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:02:59Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:06:50Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2f99c0evwt2c7kcs15vg3n",
-        "req_01ma2fa01cefcbagmg8rtxwmqb"
+        "req_01ma51wqybevqbemyqez57rabw",
+        "req_01ma51x3j1etk8btvcje3ek1h5"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "ministral-3-14b-instruct-2512",
       "model_revision": "ministral-3-14b-instruct-2512-29439f81",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:11:03Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:06:53Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxc090et2af2rhmq644h5j",
-        "req_01m9zxc1yxe9pvazn07cp6j95f"
+        "req_01ma51xsqbe67t5drd5a1emwn3",
+        "req_01ma51xvedehgrkhbgxqmstqj7"
       ],
       "measured_on": "linux"
     },
@@ -1151,35 +1151,35 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:03:18Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:07:10Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fa1evercrsn4q9dd1tjwh",
-        "req_01ma2fajj0er0aqjv26txa6njb"
+        "req_01ma51xwk3e73a13kyhy4q5t48",
+        "req_01ma51yc0xeh9vpyv1k64wzbvx"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "ministral-3-8b-instruct-2512",
       "model_revision": "ministral-3-8b-instruct-2512-5b26027e",
       "pool": "certified",
       "result": "fail",
       "reason": "no_tool_call",
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:11:23Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:07:11Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxcmraezbtny83tfp90kbk"
+        "req_01ma51yd92ey6t0c1s1v39wy7s"
       ],
       "measured_on": "linux"
     },
@@ -1205,36 +1205,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:05:28Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:08:33Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fakz9e46v6tmnhmz9dnfh",
-        "req_01ma2fcb4nezpvj46ra52wejr9"
+        "req_01ma51yez8edc85en7w36rbe2y",
+        "req_01ma5205gze2fve2skdrqk9hmj"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:13:39Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:09:18Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxf57se2pavmym6xmscecv",
-        "req_01m9zxgagxeakrec7bjnp27f7n"
+        "req_01ma520z01eaerhr9za70b26y2",
+        "req_01ma521yhnefxt449j7a7q9c2c"
       ],
       "measured_on": "linux"
     },
@@ -1260,18 +1260,20 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "north-mini-code-1.0-30b",
       "model_revision": "north-mini-code-1.0-30b-d11e61a8",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-17T17:06:06Z",
-      "run": 50107476089,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-18T17:11:20Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fek1hec2sc4qzc0hxq2jf",
-        "req_01ma2ff32cey0rha0992gbf85s"
+        "req_01ma522acye7qaxhv1w14eq2x4",
+        "req_01ma522t67eb7an14n2s808wc8",
+        "req_01ma523v3ceqk9ak58m7myg22p",
+        "req_01ma524vhret6sxzwqwh638afb"
       ],
       "measured_on": "linux"
     },
@@ -1295,19 +1297,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "north-mini-code-1.0-30b",
       "model_revision": "north-mini-code-1.0-30b-d11e61a8",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:14:09Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:11:24Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxhhppegt8fw8c982rbq4a",
-        "req_01m9zxhmmwefdrzk683a6pzfg4",
-        "req_01m9zxhpvqesfbecrna4gwsmqj"
+        "req_01ma52623qezjr8bx5gx202z72",
+        "req_01ma5264d0ecb9q32vgh3y6jy7"
       ],
       "measured_on": "linux"
     },
@@ -1443,18 +1444,19 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
       "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-16T17:16:26Z",
-      "run": 49852824970,
+      "result": "fail",
+      "reason": "gateway_refused",
+      "gateway_code": "model_loading",
+      "tested_at": "2026-12-18T17:15:40Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxnv2ne4r8jpzjbnfmd94m",
-        "req_01m9zxnx5ye0v8mes12432yvwy"
+        "req_01ma526626eyw8bmabtqba6e64",
+        "req_01ma5273pnenms06181x9s31c8",
+        "req_01ma5281dge31skt20zgs8ax2v"
       ],
       "measured_on": "linux"
     },
@@ -1480,18 +1482,18 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:06:22Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:16:27Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2ffrhaec7vbrbkd1nw1vvj",
-        "req_01ma2fg6e7e0y8hxwre9n4xt7b"
+        "req_01ma52dz57evr98syxy98517a1",
+        "req_01ma52fc0aetdtyfb257wp4wv6"
       ],
       "measured_on": "linux"
     },
@@ -1515,18 +1517,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "qwen3-30b-a3b-instruct-2507-fp8",
       "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:16:51Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:16:30Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxpdxgemy9zx7205bgy6p6",
-        "req_01m9zxpnr5ekcrqagyp3pz8x3t"
+        "req_01ma52fd7ne4sssbjkzra6as7m",
+        "req_01ma52fey7e81s3q98hpjdf9za"
       ],
       "measured_on": "linux"
     },
@@ -1589,37 +1591,37 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "qwen3.5-9b",
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:06:44Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:16:43Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fg84tez1s8fnr4d5wazfc",
-        "req_01ma2fgtewe7hrbp3nv1gv9xa2",
-        "req_01ma2fgvcqe3bakb51peypjdej"
+        "req_01ma52ffzyes1aqqd85m4pad51",
+        "req_01ma52fsmjegxs7xke0j2ms3cv",
+        "req_01ma52fvwge1qrqr6nmedt5nc9"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "qwen3.5-9b",
       "model_revision": "qwen3.5-9b-c2022362",
       "pool": "certified",
       "result": "fail",
       "reason": "no_answer",
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:17:14Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:16:46Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxqap7e8mb6b24ybs9ba9p",
-        "req_01m9zxqcbbe25rcq9hva154r0r"
+        "req_01ma52fxesepbs3hsz00qwpedx",
+        "req_01ma52fz85e1rbwqk3kfd9pcnh"
       ],
       "measured_on": "linux"
     },
@@ -1644,36 +1646,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:07:37Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:17:38Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fgwy1e879fv7tnjneaae2",
-        "req_01ma2fhma4eght2d6b9v7v8gvx"
+        "req_01ma52g0dse2tv4ecqe2jzcmg5",
+        "req_01ma52gp3mea3vctx9hx719r3k"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "qwen3.6-35b-a3b",
       "model_revision": "qwen3.6-35b-a3b-345d467b",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:18:17Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:17:48Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxs1b5edkvyyvkxw0gk4d3",
-        "req_01m9zxs8wdep7bcnq1rf0gxt27"
+        "req_01ma52hk3tex39zxj63a0vp4wb",
+        "req_01ma52htrjek4tsb7n83sn23g0"
       ],
       "measured_on": "linux"
     },
@@ -1699,21 +1701,19 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "qwen3.6-40b-uncensor",
       "model_revision": "qwen3.6-40b-uncensor-bc23dff6",
       "pool": "certified",
       "result": "fail",
       "reason": "gateway_refused",
       "gateway_code": "model_loading",
-      "tested_at": "2026-12-17T17:09:50Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:18:34Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fjh4ge9bs5sd54wdf7684",
-        "req_01ma2fkjj2e059zd31y5x1nwv0",
-        "req_01ma2fmh5yeck9faamhwpvxw38",
-        "req_01ma2fnhv2ew58qs9574njycav",
-        "req_01ma2fpfzper7tqb1zqspaajar"
+        "req_01ma52hwmde6sb98xn4jk2em1f",
+        "req_01ma52jxzge2erhykjsz3ev7x4",
+        "req_01ma52k60ne9g9t3kq7sdpe18q"
       ],
       "measured_on": "linux"
     },
@@ -1738,18 +1738,18 @@
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "qwen3.6-40b-uncensor",
       "model_revision": "qwen3.6-40b-uncensor-bc23dff6",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:20:59Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:18:42Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zxy1qeetvrdvnk4s3fzfeh",
-        "req_01m9zxy6czesk8h43w0s55k8ga"
+        "req_01ma52k9nze1esnx1s76r3xfyx",
+        "req_01ma52kffeedwtd8pq36ezk6px"
       ],
       "measured_on": "linux"
     },
@@ -1813,36 +1813,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.351",
+      "agent_version": "2.1.352",
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-17T17:10:50Z",
-      "run": 50107476089,
+      "tested_at": "2026-12-18T17:19:53Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01ma2fpjpjefsvwmynx9vfcz9p",
-        "req_01ma2fr77zew7a3atj93hf406f"
+        "req_01ma52khsbe5pah308bybb7swt",
+        "req_01ma52ndm4enxbcvhr30mnsd92"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.178.0",
+      "agent_version": "0.179.0",
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-16T17:23:28Z",
-      "run": 49852824970,
+      "tested_at": "2026-12-18T17:20:32Z",
+      "run": 50343855174,
       "request_ids": [
-        "req_01m9zy1q0rehmvt9j41s1a8raq",
-        "req_01m9zy2m5kegqby37v89d8xnjs"
+        "req_01ma52npx1es6ayk19w9c408np",
+        "req_01ma52pmcwe7aac205ktwx20ea"
       ],
       "measured_on": "linux"
     },
