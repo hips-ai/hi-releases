@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 169,
-  "issued_at": "2026-12-18T17:20:35Z",
+  "sequence": 170,
+  "issued_at": "2026-12-19T04:32:59Z",
   "results": [
     {
       "agent": "claude",
@@ -609,61 +609,6 @@
       "agent": "claude",
       "agent_name": "Claude Code",
       "agent_version": "2.1.352",
-      "model": "glm-5.3-flash",
-      "model_revision": "glm-5.3-flash-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-18T17:01:37Z",
-      "run": 50343855174,
-      "request_ids": [
-        "req_01ma51m5ame1grrrrbdmhqt7nv",
-        "req_01ma51m6sceqhvz0qdgqv1bv8c"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "codex",
-      "agent_name": "Codex",
-      "agent_version": "0.179.0",
-      "model": "glm-5.3-flash",
-      "model_revision": "glm-5.3-flash-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-18T17:01:40Z",
-      "run": 50343855174,
-      "request_ids": [
-        "req_01ma51m8akek3tfshza39p5nv5",
-        "req_01ma51m9sgeazt2e3hd0jkb0da"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "opencode",
-      "agent_name": "OpenCode",
-      "agent_version": "2.5.1",
-      "model": "glm-5.3-flash",
-      "model_revision": "glm-5.3-flash-1",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-09T21:02:22Z",
-      "run": 48403477794,
-      "request_ids": [
-        "req_01m9e9tgpxen6s2ad00mqe0896",
-        "req_01m9e9tgthet38de1d9jsv5d9j",
-        "req_01m9e9tj6pe7fvh5c74q0n72mk"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "claude",
-      "agent_name": "Claude Code",
-      "agent_version": "2.1.352",
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
@@ -1264,16 +1209,14 @@
       "model": "north-mini-code-1.0-30b",
       "model_revision": "north-mini-code-1.0-30b-d11e61a8",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-18T17:11:20Z",
-      "run": 50343855174,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-19T04:31:33Z",
+      "run": 50443425420,
       "request_ids": [
-        "req_01ma522acye7qaxhv1w14eq2x4",
-        "req_01ma522t67eb7an14n2s808wc8",
-        "req_01ma523v3ceqk9ak58m7myg22p",
-        "req_01ma524vhret6sxzwqwh638afb"
+        "req_01ma6930d7ek4vp2gd7b91pz0b",
+        "req_01ma693e6ce8z8y1msnjc5tdww"
       ],
       "measured_on": "linux"
     },
