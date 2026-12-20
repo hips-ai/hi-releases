@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 171,
-  "issued_at": "2026-12-19T17:15:36Z",
+  "sequence": 172,
+  "issued_at": "2026-12-20T04:30:21Z",
   "results": [
     {
       "agent": "claude",
@@ -612,15 +612,14 @@
       "model": "gpt-oss-120b",
       "model_revision": "gpt-oss-120b-b5c939de",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-19T17:01:24Z",
-      "run": 50514142180,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-20T04:29:37Z",
+      "run": 50580900442,
       "request_ids": [
-        "req_01ma7kysj5ej5t95j2mm4q3xt8",
-        "req_01ma7kzrn4e188r4e635sm45df",
-        "req_01ma7m0ctnetptx1nc8v8gq9cx"
+        "req_01ma8vbxr0ekwbhxbzjan5a412",
+        "req_01ma8vchkwex8svn79gwax12zf"
       ],
       "measured_on": "linux"
     },
