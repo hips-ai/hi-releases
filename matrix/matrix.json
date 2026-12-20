@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 71,
-  "issued_at": "2026-12-19T05:07:48Z",
+  "sequence": 72,
+  "issued_at": "2026-12-20T04:47:24Z",
   "agents": {
     "aider": [
       {
@@ -1283,6 +1283,22 @@
         "platforms": [
           "macos"
         ]
+      },
+      {
+        "first": "0.10.10",
+        "last": "0.10.10",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "0.10.10",
+        "last": "0.10.10",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
       }
     ],
     "qwen": [
@@ -1296,24 +1312,24 @@
       },
       {
         "first": "0.26.9",
-        "last": "0.30.6",
-        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
+        "last": "0.30.8",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.27.2",
-        "last": "0.30.6",
-        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
+        "last": "0.30.8",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.29.8",
-        "last": "0.30.6",
-        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
+        "last": "0.30.8",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -1521,6 +1537,30 @@
           "windows"
         ],
         "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.1's first request is 6258 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
+      },
+      {
+        "release": "2.6.3",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on Linux x64",
+        "platforms": [
+          "linux"
+        ],
+        "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.3's first request is 6230 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
+      },
+      {
+        "release": "2.6.3",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on macOS arm64",
+        "platforms": [
+          "macos"
+        ],
+        "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.3's first request is 6269 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
+      },
+      {
+        "release": "2.6.3",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test opencode_sends_what_hi_s_plan_says failed: OpenCode 2.6.3's first request is 6258 tokens by the gateway's estimate, above its context floor of 5000: measure it again and raise the floor."
       }
     ],
     "prime-agent": [
@@ -1587,6 +1627,14 @@
       {
         "release": "0.10.9",
         "measured": "capture tests of each release in run 50443425420, 2026-12-19, on Windows x64",
+        "platforms": [
+          "windows"
+        ],
+        "what": "Capture test prime_agent_sends_what_hi_s_plan_says failed: traffic to another host with its traffic off."
+      },
+      {
+        "release": "0.10.10",
+        "measured": "capture tests of each release in run 50580900442, 2026-12-20, on Windows x64",
         "platforms": [
           "windows"
         ],
