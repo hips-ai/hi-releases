@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 74,
-  "issued_at": "2026-12-21T20:37:36Z",
+  "sequence": 75,
+  "issued_at": "2026-12-21T20:51:34Z",
   "agents": {
     "aider": [
       {
@@ -74,16 +74,16 @@
     "cline": [
       {
         "first": "3.0.74",
-        "last": "3.0.76",
-        "measured": "capture tests of each release in run 45834563594, 2026-11-26, on macOS arm64",
+        "last": "3.0.77",
+        "measured": "capture tests of each release in run 50894067822, 2026-12-21, on macOS arm64, measured again by hand",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "3.0.74",
-        "last": "3.0.76",
-        "measured": "capture tests of each release in run 45834563594, 2026-11-26, on Linux x64",
+        "last": "3.0.77",
+        "measured": "capture tests of each release in run 50894067822, 2026-12-21, on Linux x64, measured again by hand",
         "platforms": [
           "linux"
         ]
@@ -1521,24 +1521,6 @@
           "linux"
         ],
         "what": "It printed version sudo: preserving the entire environment is not supported."
-      }
-    ],
-    "cline": [
-      {
-        "release": "3.0.77",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on Linux x64, measured again by hand",
-        "platforms": [
-          "linux"
-        ],
-        "what": "It did not install from its registry."
-      },
-      {
-        "release": "3.0.77",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on macOS arm64, measured again by hand",
-        "platforms": [
-          "macos"
-        ],
-        "what": "It did not install from its registry."
       }
     ],
     "codex": [
