@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 174,
-  "issued_at": "2026-12-22T04:39:32Z",
+  "sequence": 175,
+  "issued_at": "2026-12-22T17:03:03Z",
   "results": [
     {
       "agent": "claude",
@@ -321,16 +321,15 @@
       "model": "devstral-small-2-24b-instruct-2512",
       "model_revision": "devstral-small-2-24b-instruct-2512-55c5b41e",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-21T20:43:37Z",
-      "run": 50894067822,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-22T16:59:40Z",
+      "run": 51116288473,
       "request_ids": [
-        "req_01mad5fvn9efxszqkn3hbp4q60",
-        "req_01mad5fvgveta97n5rcw7crbts",
-        "req_01mad5gsgne699dz4stee13m2s",
-        "req_01mad5gw2qegj946r0t31sq58w"
+        "req_01mafb326ge8qrd2td0qjjsn6w",
+        "req_01mafb3299ebatk41eqs7y598k",
+        "req_01mafb3ggcedf8mndjjkzete89"
       ],
       "measured_on": "linux"
     },
@@ -1196,16 +1195,15 @@
       "model": "muse-glimmer-30b",
       "model_revision": "muse-glimmer-30b-1297fd7d",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-21T20:58:48Z",
-      "run": 50894067822,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-22T17:00:32Z",
+      "run": 51116288473,
       "request_ids": [
-        "req_01mad69jy8eynbbd4snnnt6dxe",
-        "req_01mad69jsyee9vez4tp5kagmxv",
-        "req_01mad6agx3edk9f5aw87nwae8j",
-        "req_01mad6bg6xedg9ba1zvvbm8wyf"
+        "req_01mafb3jfkeg7ashewjn4b77m5",
+        "req_01mafb3jj3e9c84nv5r1nc4xjf",
+        "req_01mafb4k50e5p9ek3p8hadnnyf"
       ],
       "measured_on": "linux"
     },
@@ -1320,34 +1318,36 @@
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.346",
+      "agent_version": "2.1.354",
       "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-12T17:02:35Z",
-      "run": 49000822708,
+      "tested_at": "2026-12-22T17:01:33Z",
+      "run": 51116288473,
       "request_ids": [
-        "req_01m9nk9nysewma524vdafbajwc"
+        "req_01mafb553aep2a40695ft3drm4",
+        "req_01mafb5wjae51tsh88yc1wdbzy"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "codex",
       "agent_name": "Codex",
-      "agent_version": "0.177.4",
+      "agent_version": "0.179.0",
       "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-13T02:54:11Z",
-      "run": 49058427318,
+      "tested_at": "2026-12-22T17:02:02Z",
+      "run": 51116288473,
       "request_ids": [
-        "req_01m9pn4y5petps84qyacybxew0"
+        "req_01mafb70t9e4ebnjc6cmc8d4fa",
+        "req_01mafb7kq4eecb071w82y9sdrg"
       ],
       "measured_on": "linux"
     },
@@ -1800,18 +1800,15 @@
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "model_loading",
-      "tested_at": "2026-12-21T21:08:48Z",
-      "run": 50894067822,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-22T17:02:50Z",
+      "run": 51116288473,
       "request_ids": [
-        "req_01mad6ty8jebgs3p49zddv8e5j",
-        "req_01mad6ty4ye3pv2be3efwasfbk",
-        "req_01mad6vw7cenr8rs8gq7q7xcgs",
-        "req_01mad6wt1zeqw9tvz4wndkgaja",
-        "req_01mad6xqwzegpaqz33wsrfx8zz",
-        "req_01mad6y8n5ed7avx5de374ykjn"
+        "req_01mafb7x4hezx9t703fq5pw6bp",
+        "req_01mafb7x1peccr12p6f51nf7ke",
+        "req_01mafb8dfdewg8nyfm9pjdymp0"
       ],
       "measured_on": "linux"
     }
