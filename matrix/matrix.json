@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 75,
-  "issued_at": "2026-12-21T20:51:34Z",
+  "sequence": 76,
+  "issued_at": "2026-12-22T04:48:44Z",
   "agents": {
     "aider": [
       {
@@ -1308,24 +1308,24 @@
     "pi": [
       {
         "first": "1.5.0",
-        "last": "1.10.0",
-        "measured": "capture tests of each release in run 48931523088, 2026-12-12, on macOS arm64",
+        "last": "1.11.0",
+        "measured": "capture tests of each release in run 50972485662, 2026-12-22, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "1.5.0",
-        "last": "1.10.0",
-        "measured": "capture tests of each release in run 48931523088, 2026-12-12, on Linux x64",
+        "last": "1.11.0",
+        "measured": "capture tests of each release in run 50972485662, 2026-12-22, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "1.5.2",
-        "last": "1.10.0",
-        "measured": "capture tests of each release in run 48931523088, 2026-12-12, on Windows x64",
+        "last": "1.11.0",
+        "measured": "capture tests of each release in run 50972485662, 2026-12-22, on Windows x64",
         "platforms": [
           "windows"
         ]
