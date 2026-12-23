@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 76,
-  "issued_at": "2026-12-22T04:48:44Z",
+  "sequence": 77,
+  "issued_at": "2026-12-23T04:57:19Z",
   "agents": {
     "aider": [
       {
@@ -48,24 +48,24 @@
       },
       {
         "first": "2.1.337",
-        "last": "2.1.354",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on Windows x64",
+        "last": "2.1.357",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.354",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on macOS arm64",
+        "last": "2.1.357",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.341",
-        "last": "2.1.354",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on Linux x64",
+        "last": "2.1.357",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -188,16 +188,16 @@
       },
       {
         "first": "0.177.3",
-        "last": "0.179.0",
-        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on macOS arm64",
+        "last": "0.180.0",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.177.3",
-        "last": "0.179.0",
-        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Linux x64",
+        "last": "0.180.0",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -212,8 +212,8 @@
       },
       {
         "first": "0.178.0",
-        "last": "0.179.0",
-        "measured": "capture tests of each release in run 50224941447, 2026-12-18, on Windows x64",
+        "last": "0.180.0",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -1160,24 +1160,24 @@
       },
       {
         "first": "7.8.27",
-        "last": "7.10.0",
-        "measured": "capture tests of each release in run 50443425420, 2026-12-19, on macOS arm64",
+        "last": "7.11.2",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "7.8.27",
-        "last": "7.10.0",
-        "measured": "capture tests of each release in run 50443425420, 2026-12-19, on Linux x64",
+        "last": "7.11.2",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "7.9.1",
-        "last": "7.10.0",
-        "measured": "capture tests of each release in run 50443425420, 2026-12-19, on Windows x64",
+        "last": "7.11.2",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -1282,26 +1282,26 @@
       },
       {
         "first": "2.6.5",
-        "last": "2.6.6",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on Linux x64",
+        "last": "2.6.7",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
         "platforms": [
-          "linux"
+          "windows"
         ]
       },
       {
         "first": "2.6.5",
-        "last": "2.6.6",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on macOS arm64",
+        "last": "2.6.7",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.6.5",
-        "last": "2.6.6",
-        "measured": "capture tests of each release in run 50889226005, 2026-12-21, on Windows x64",
+        "last": "2.6.7",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
         "platforms": [
-          "windows"
+          "linux"
         ]
       }
     ],
@@ -1464,24 +1464,24 @@
       },
       {
         "first": "0.26.9",
-        "last": "0.30.9",
-        "measured": "capture tests of each release in run 50728658267, 2026-12-21, on macOS arm64",
+        "last": "0.31.0",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "0.27.2",
-        "last": "0.30.9",
-        "measured": "capture tests of each release in run 50728658267, 2026-12-21, on Windows x64",
+        "last": "0.31.0",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "0.29.8",
-        "last": "0.30.9",
-        "measured": "capture tests of each release in run 50728658267, 2026-12-21, on Linux x64",
+        "last": "0.31.0",
+        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
         "platforms": [
           "linux"
         ]
