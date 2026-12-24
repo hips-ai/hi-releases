@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 77,
-  "issued_at": "2026-12-23T04:57:19Z",
+  "sequence": 78,
+  "issued_at": "2026-12-24T05:08:13Z",
   "agents": {
     "aider": [
       {
@@ -48,24 +48,24 @@
       },
       {
         "first": "2.1.337",
-        "last": "2.1.357",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
+        "last": "2.1.358",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.1.337",
-        "last": "2.1.357",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
+        "last": "2.1.358",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.1.341",
-        "last": "2.1.357",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
+        "last": "2.1.358",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Linux x64",
         "platforms": [
           "linux"
         ]
@@ -1126,26 +1126,26 @@
       },
       {
         "first": "1.0.8",
-        "last": "1.0.8",
-        "measured": "capture tests of each release in run 50728658267, 2026-12-21, on Linux x64",
+        "last": "1.1.0",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Windows x64",
         "platforms": [
-          "linux"
+          "windows"
         ]
       },
       {
         "first": "1.0.8",
-        "last": "1.0.8",
-        "measured": "capture tests of each release in run 50728658267, 2026-12-21, on macOS arm64",
+        "last": "1.1.0",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "1.0.8",
-        "last": "1.0.8",
-        "measured": "capture tests of each release in run 50728658267, 2026-12-21, on Windows x64",
+        "last": "1.1.0",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Linux x64",
         "platforms": [
-          "windows"
+          "linux"
         ]
       }
     ],
@@ -1160,24 +1160,24 @@
       },
       {
         "first": "7.8.27",
-        "last": "7.11.2",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
+        "last": "7.11.3",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "7.8.27",
-        "last": "7.11.2",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
+        "last": "7.11.3",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Linux x64",
         "platforms": [
           "linux"
         ]
       },
       {
         "first": "7.9.1",
-        "last": "7.11.2",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
+        "last": "7.11.3",
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -1661,6 +1661,15 @@
           "linux"
         ],
         "what": "It printed version sudo: preserving the entire environment is not supported."
+      }
+    ]
+  },
+  "auto_mode": {
+    "claude": [
+      {
+        "release": "2.1.358",
+        "ok": true,
+        "measured": "capture tests of each release in run 51509524588, 2026-12-24, on Linux x64"
       }
     ]
   }
