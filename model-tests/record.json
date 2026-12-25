@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 180,
-  "issued_at": "2026-12-25T17:35:24Z",
+  "sequence": 181,
+  "issued_at": "2026-12-25T17:40:04Z",
   "results": [
     {
       "agent": "claude",
@@ -1909,12 +1909,15 @@
       "model": "qwen3.8-27b",
       "model_revision": "qwen3.8-27b-37561816",
       "pool": "certified",
-      "result": "fail",
-      "reason": "timeout",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-25T17:35:22Z",
-      "run": 51822026638,
-      "request_ids": [],
+      "tested_at": "2026-12-25T17:39:57Z",
+      "run": 51823068153,
+      "request_ids": [
+        "req_01maq4j56meamrbhnc6vb4qdsc",
+        "req_01maq4jxv4e208ca14xwjdxv3y"
+      ],
       "measured_on": "linux"
     }
   ]
