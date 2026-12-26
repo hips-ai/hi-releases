@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 181,
-  "issued_at": "2026-12-25T17:40:04Z",
+  "sequence": 182,
+  "issued_at": "2026-12-26T09:22:02Z",
   "results": [
     {
       "agent": "claude",
@@ -275,6 +275,42 @@
         "req_01mahxj11yeryt5jqq4sg40g98",
         "req_01mahxj159e02rchj6zsj5hxhb",
         "req_01mahxj1w1e6rb8hfsnzpjb010"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.358",
+      "model": "deepseek-v4.1-flash-1214-uncensored",
+      "model_revision": "deepseek-v4.1-flash-1214-uncensored-1",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-26T09:18:59Z",
+      "run": 51927098399,
+      "request_ids": [
+        "req_01martark3era9mq5f1annw7bp",
+        "req_01martatg6e95t6xqe2dgmjf8y"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.180.0",
+      "model": "deepseek-v4.1-flash-1214-uncensored",
+      "model_revision": "deepseek-v4.1-flash-1214-uncensored-1",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-26T09:19:01Z",
+      "run": 51927098399,
+      "request_ids": [
+        "req_01martawj0edc98abajxr25hvv",
+        "req_01martaxvwewe8306av3vzmfr2"
       ],
       "measured_on": "linux"
     },
@@ -1425,76 +1461,40 @@
       "measured_on": "linux"
     },
     {
-      "agent": "claude",
-      "agent_name": "Claude Code",
-      "agent_version": "2.1.354",
-      "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-      "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
-      "pool": "certified",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-12-22T17:01:33Z",
-      "run": 51116288473,
-      "request_ids": [
-        "req_01mafb553aep2a40695ft3drm4",
-        "req_01mafb5wjae51tsh88yc1wdbzy"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "codex",
-      "agent_name": "Codex",
-      "agent_version": "0.180.0",
-      "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-      "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.6.7",
+      "model": "nvidia-nemotron-3-nano-30b-a3b",
+      "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf77c317",
       "pool": "certified",
       "result": "fail",
-      "reason": "timeout",
+      "reason": "tool_result_not_sent",
       "gateway_code": null,
-      "tested_at": "2026-12-24T04:40:19Z",
-      "run": 51509524588,
+      "tested_at": "2026-12-26T09:20:20Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mak5bdp3ej19cc9jmem9g6sz"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "opencode",
-      "agent_name": "OpenCode",
-      "agent_version": "2.6.7",
-      "model": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-      "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf16-bf77c317",
-      "pool": "certified",
-      "result": "fail",
-      "reason": "no_tool_call",
-      "gateway_code": null,
-      "tested_at": "2026-12-23T17:21:27Z",
-      "run": 51388107812,
-      "request_ids": [
-        "req_01mahym946ek3apyq69rcdtd94",
-        "req_01mahynd9yen8tq3cp3g92wph4",
-        "req_01mahynxyce81aqazvc6r7nsve",
-        "req_01mahypmdpe3z9vekv5nreaykx",
-        "req_01mahyq6eperzt37wf0kxw8cy4"
+        "req_01martb5q8epj8jrmjvrc74j9e",
+        "req_01martb5q4ezg8rmebsy39pxb2",
+        "req_01martcjpee8n8zbwbv3qn6xen",
+        "req_01martczd1e1vtvf2b6t77ktdz"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.357",
-      "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
-      "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
+      "agent_version": "2.1.358",
+      "model": "nvidia-nemotron-3.5-lightning-30b-a3b",
+      "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-a9904d24",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-24T04:40:39Z",
-      "run": 51509524588,
+      "tested_at": "2026-12-26T09:20:40Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mak5k6nre3sbzt9bet1c879r",
-        "req_01mak5kqapehw82ypj7acepcxp"
+        "req_01martdc6beh5b4yd0bg96tz32",
+        "req_01martdxkwepz8qwyt2pca03ak"
       ],
       "measured_on": "linux"
     },
@@ -1502,17 +1502,17 @@
       "agent": "codex",
       "agent_name": "Codex",
       "agent_version": "0.180.0",
-      "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
-      "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
+      "model": "nvidia-nemotron-3.5-lightning-30b-a3b",
+      "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-a9904d24",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-23T17:22:29Z",
-      "run": 51388107812,
+      "tested_at": "2026-12-26T09:20:44Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mahyr5msetgah1h8jgmqrees",
-        "req_01mahyt17dek2r3q2zvf5cax1z"
+        "req_01martdz6ee708w83r6v3s1hqr",
+        "req_01marte1f9e5kbvvvjegpmnrz8"
       ],
       "measured_on": "linux"
     },
@@ -1520,53 +1520,36 @@
       "agent": "opencode",
       "agent_name": "OpenCode",
       "agent_version": "2.6.7",
-      "model": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
-      "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-bf16-a9904d24",
+      "model": "nvidia-nemotron-3.5-lightning-30b-a3b",
+      "model_revision": "nvidia-nemotron-3.5-lightning-30b-a3b-a9904d24",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-23T17:22:52Z",
-      "run": 51388107812,
+      "tested_at": "2026-12-26T09:21:02Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mahyt2y3eg28x8mmxrhx8k5q",
-        "req_01mahyt34cep2bh7y1n69rzkr7",
-        "req_01mahytprxegw8z4q0fth515y8"
+        "req_01marte41qesgt3bcecp1zbm14",
+        "req_01marte41ae4dtfb143243p7mw",
+        "req_01martejj0e1d90kbnhdd6c4vq"
       ],
       "measured_on": "linux"
     },
     {
       "agent": "claude",
       "agent_name": "Claude Code",
-      "agent_version": "2.1.357",
-      "model": "qwen3-30b-a3b-instruct-2507-fp8",
-      "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
+      "agent_version": "2.1.358",
+      "model": "qwen3-30b-a3b-instruct-2507",
+      "model_revision": "qwen3-30b-a3b-instruct-2507-5a5a7763",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-24T04:41:26Z",
-      "run": 51509524588,
+      "tested_at": "2026-12-26T09:21:40Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mak5kt3gen69f1y59bbxv92t",
-        "req_01mak5myezepj8c1z0p2gz9a97"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "claude",
-      "agent_name": "Claude Code",
-      "agent_version": "2.1.325",
-      "model": "qwen3-30b-a3b-instruct-2507-fp8",
-      "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
-      "pool": "community",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-11-14T05:16:30Z",
-      "run": 43560189660,
-      "request_ids": [
-        "req_01m7c7rp04evqrgk1qar45dvae"
+        "req_01martememe8qagc6zcbfarh0k",
+        "req_01martfrzxe2ar527en6dse2xa"
       ],
       "measured_on": "linux"
     },
@@ -1574,35 +1557,17 @@
       "agent": "codex",
       "agent_name": "Codex",
       "agent_version": "0.180.0",
-      "model": "qwen3-30b-a3b-instruct-2507-fp8",
-      "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
+      "model": "qwen3-30b-a3b-instruct-2507",
+      "model_revision": "qwen3-30b-a3b-instruct-2507-5a5a7763",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-24T04:41:29Z",
-      "run": 51509524588,
+      "tested_at": "2026-12-26T09:21:43Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mak5n7zpejr9h3htk94xyzjm",
-        "req_01mak5n9h2eqark7c8h5qp37m8"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "codex",
-      "agent_name": "Codex",
-      "agent_version": "0.169.0",
-      "model": "qwen3-30b-a3b-instruct-2507-fp8",
-      "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
-      "pool": "community",
-      "result": "pass",
-      "reason": null,
-      "gateway_code": null,
-      "tested_at": "2026-11-16T05:10:53Z",
-      "run": 43807645743,
-      "request_ids": [
-        "req_01m7hc6xzrebebtjnzma87mmr7",
-        "req_01m7hc7mkje0jskzcermyqvgxj"
+        "req_01martft8hes384fn4nyat4vgp",
+        "req_01martfvg1ez2t9btmzgpkvc7g"
       ],
       "measured_on": "linux"
     },
@@ -1610,37 +1575,18 @@
       "agent": "opencode",
       "agent_name": "OpenCode",
       "agent_version": "2.6.7",
-      "model": "qwen3-30b-a3b-instruct-2507-fp8",
-      "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
+      "model": "qwen3-30b-a3b-instruct-2507",
+      "model_revision": "qwen3-30b-a3b-instruct-2507-5a5a7763",
       "pool": "certified",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-24T04:41:49Z",
-      "run": 51509524588,
+      "tested_at": "2026-12-26T09:21:57Z",
+      "run": 51927098399,
       "request_ids": [
-        "req_01mak5nc1keey99218fppgcvkq",
-        "req_01mak5nc4yeananvfxsxdxxqzy",
-        "req_01mak5nxcae2ztjxjk9ysn9mfx"
-      ],
-      "measured_on": "linux"
-    },
-    {
-      "agent": "opencode",
-      "agent_name": "OpenCode",
-      "agent_version": "2.3.0",
-      "model": "qwen3-30b-a3b-instruct-2507-fp8",
-      "model_revision": "qwen3-30b-a3b-instruct-2507-fp8-5a5a7763",
-      "pool": "community",
-      "result": "not_run",
-      "reason": "no_capacity",
-      "gateway_code": null,
-      "tested_at": "2026-11-14T01:17:17Z",
-      "run": 43537292060,
-      "request_ids": [
-        "req_01m7bt2ng4e3jtqdehr6g0bcb0",
-        "req_01m7bt2nk6e848t5259q54j7mh",
-        "req_01m7bt2nmxezaspy90xf1gqfr3"
+        "req_01martfx9dehv8gm6bjmky57rh",
+        "req_01martfxamexws589e7mwry69n",
+        "req_01martg9y4erk86pj86atjc2zg"
       ],
       "measured_on": "linux"
     },
