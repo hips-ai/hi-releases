@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 183,
-  "issued_at": "2026-12-27T01:46:55Z",
+  "sequence": 184,
+  "issued_at": "2026-12-27T04:30:44Z",
   "results": [
     {
       "agent": "claude",
@@ -10,15 +10,14 @@
       "model": "claude-opus-5-5",
       "model_revision": "claude-opus-5-5-1",
       "pool": "none",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "unknown_parameter",
-      "tested_at": "2026-12-27T01:45:03Z",
-      "run": 52039707663,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-27T04:30:14Z",
+      "run": 52056885740,
       "request_ids": [
-        "req_01matjr8a5ec6bktc3zmt9f8yx",
-        "req_01matjr8p1e4e97m220fp4tp14",
-        "req_01matjrbf0edsaj071f9hte5m0"
+        "req_01matw6qrwe5ktfsm01yt9v6st",
+        "req_01matw6t99e1gsg2nn7f2c3tce"
       ],
       "measured_on": "linux"
     },
@@ -66,15 +65,14 @@
       "model": "claude-sonnet-5-5",
       "model_revision": "claude-sonnet-5-5-1",
       "pool": "none",
-      "result": "fail",
-      "reason": "gateway_refused",
-      "gateway_code": "unknown_parameter",
-      "tested_at": "2026-12-27T01:45:18Z",
-      "run": 52039707663,
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-27T04:30:18Z",
+      "run": 52056885740,
       "request_ids": [
-        "req_01matjrrt2e2ya9besbatmqtab",
-        "req_01matjrs3eegj970j6tcctsyyh",
-        "req_01matjrtynev6aammr5fsnavxw"
+        "req_01matw6wpaetjtngz50mka0x5n",
+        "req_01matw6yq6ermtvz26j7pferjz"
       ],
       "measured_on": "linux"
     },
@@ -1598,13 +1596,14 @@
       "model": "nvidia-nemotron-3-nano-30b-a3b",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf77c317",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-27T01:46:00Z",
-      "run": 52039707663,
+      "tested_at": "2026-12-27T04:30:35Z",
+      "run": 52056885740,
       "request_ids": [
-        "req_01matjs7wte5kbey60agvav7a7"
+        "req_01matw70qjevw9wnx5kz940eb5",
+        "req_01matw7es3e3jb58r7dezmvtzm"
       ],
       "measured_on": "linux"
     },
@@ -1615,13 +1614,14 @@
       "model": "nvidia-nemotron-3-nano-30b-a3b",
       "model_revision": "nvidia-nemotron-3-nano-30b-a3b-bf77c317",
       "pool": "certified",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-27T01:46:31Z",
-      "run": 52039707663,
+      "tested_at": "2026-12-27T04:30:40Z",
+      "run": 52056885740,
       "request_ids": [
-        "req_01matjt5zteajbq8vt8vggr7b6"
+        "req_01matw7h5fehw8w6xqq33xp4tr",
+        "req_01matw7kyyew6tggddsq7csgpt"
       ],
       "measured_on": "linux"
     },
