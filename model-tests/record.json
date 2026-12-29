@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 184,
-  "issued_at": "2026-12-27T04:30:44Z",
+  "sequence": 185,
+  "issued_at": "2026-12-29T17:05:05Z",
   "results": [
     {
       "agent": "claude",
@@ -394,15 +394,15 @@
       "agent_version": "2.1.358",
       "model": "deepseek-v4.1-flash-1214-uncensored",
       "model_revision": "deepseek-v4.1-flash-1214-uncensored-1",
-      "pool": "certified",
+      "pool": "none",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-26T09:18:59Z",
-      "run": 51927098399,
+      "tested_at": "2026-12-29T16:59:37Z",
+      "run": 52569282895,
       "request_ids": [
-        "req_01martark3era9mq5f1annw7bp",
-        "req_01martatg6e95t6xqe2dgmjf8y"
+        "req_01mb1bwc16exa8r5gz29vpm82t",
+        "req_01mb1bwecxe0vvj8w5s70hpyw6"
       ],
       "measured_on": "linux"
     },
@@ -412,15 +412,15 @@
       "agent_version": "0.180.0",
       "model": "deepseek-v4.1-flash-1214-uncensored",
       "model_revision": "deepseek-v4.1-flash-1214-uncensored-1",
-      "pool": "certified",
+      "pool": "none",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-26T09:19:01Z",
-      "run": 51927098399,
+      "tested_at": "2026-12-29T16:59:41Z",
+      "run": 52569282895,
       "request_ids": [
-        "req_01martawj0edc98abajxr25hvv",
-        "req_01martaxvwewe8306av3vzmfr2"
+        "req_01mb1bwgbsevhbfsgnea3qvmb7",
+        "req_01mb1bwhkreyttsvb87yfh3pyt"
       ],
       "measured_on": "linux"
     },
@@ -430,16 +430,16 @@
       "agent_version": "2.6.7",
       "model": "deepseek-v4.1-flash-1214-uncensored",
       "model_revision": "deepseek-v4.1-flash-1214-uncensored-1",
-      "pool": "certified",
+      "pool": "none",
       "result": "pass",
       "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-27T01:45:29Z",
-      "run": 52039707663,
+      "tested_at": "2026-12-29T16:59:45Z",
+      "run": 52569282895,
       "request_ids": [
-        "req_01matjs5fvev9rd9dxrgym0ajz",
-        "req_01matjs5fjebwb982e5xt0qq1t",
-        "req_01matjs6k1efnrseh17h8gj7fr"
+        "req_01mb1bwn48ehcr8wyptm72fzt2",
+        "req_01mb1bwn5fedt8mwmenq9y5950",
+        "req_01mb1bwp4cejh94j1b8c1hz11q"
       ],
       "measured_on": "linux"
     },
@@ -495,6 +495,226 @@
         "req_01mahxm3cxejabw9z4jk3842zs",
         "req_01mahxm3fxexy92henaqsk5rb1",
         "req_01mahxmm91eytv7f7b7978t1x6"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.358",
+      "model": "gemini-carbon-latest",
+      "model_revision": "gemini-carbon-latest-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:05Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1bwqgmede9dfar0x8y4stb",
+        "req_01mb1bww8xed5r4yw43amhv248"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.180.0",
+      "model": "gemini-carbon-latest",
+      "model_revision": "gemini-carbon-latest-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:15Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c10cne8w9g45ahzpjcbh4",
+        "req_01mb1c15vqe4nbnnmzyfjx5ax7"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.6.7",
+      "model": "gemini-carbon-latest",
+      "model_revision": "gemini-carbon-latest-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:26Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c1axfe0tran4xmv4325hx",
+        "req_01mb1c1axbewnvyf4zdnqa8t1j",
+        "req_01mb1c1gcxewya18n98aq0txp1"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.358",
+      "model": "gemini-helium",
+      "model_revision": "gemini-helium-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:32Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c1q24ep7vyjnhx3an2h0p",
+        "req_01mb1c1s3segyvsjb0az8y0sg0"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.180.0",
+      "model": "gemini-helium",
+      "model_revision": "gemini-helium-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:36Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c1tzjes3bh22b6f50xpwm",
+        "req_01mb1c1wxje369mmje37gf9vwn"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.6.7",
+      "model": "gemini-helium",
+      "model_revision": "gemini-helium-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:41Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c1znqe7f882zhe6hcndwp",
+        "req_01mb1c1znmepnvv0pamev94ks6",
+        "req_01mb1c21wre17bkfqvxpggb42m"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.358",
+      "model": "gemini-nano-banana-3",
+      "model_revision": "gemini-nano-banana-3-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:02:49Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c244xecbabz0sskr9cv4k",
+        "req_01mb1c26e1esa85gs9d46skvq9",
+        "req_01mb1c28wzephajmsg4x3h1s80"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.180.0",
+      "model": "gemini-nano-banana-3",
+      "model_revision": "gemini-nano-banana-3-1",
+      "pool": "none",
+      "result": "not_run",
+      "reason": "no_capacity",
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:03:20Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c2c0geeb81133d0d6y7ys",
+        "req_01mb1c38cae0hr6rr8pxd8vnv8"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.6.7",
+      "model": "gemini-nano-banana-3",
+      "model_revision": "gemini-nano-banana-3-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:03:42Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c3d9ke2mrtsbm1jxzx6cf",
+        "req_01mb1c3eg5e6esnthv9vzhwzk4"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.358",
+      "model": "gemini-neon-latest",
+      "model_revision": "gemini-neon-latest-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:03:48Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c3yvbe3p8taqmvg6py6wz",
+        "req_01mb1c428tejnsmr8rc1sqe31k"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.180.0",
+      "model": "gemini-neon-latest",
+      "model_revision": "gemini-neon-latest-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:03:54Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c45edeg2v39ab980a0f6e",
+        "req_01mb1c48ejecbvks157r2kk35d"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.6.7",
+      "model": "gemini-neon-latest",
+      "model_revision": "gemini-neon-latest-1",
+      "pool": "none",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2026-12-29T17:04:02Z",
+      "run": 52569282895,
+      "request_ids": [
+        "req_01mb1c4c7ge6s812m0hc52d8he",
+        "req_01mb1c4c51eecsd3r9k2xgxjqq",
+        "req_01mb1c4g03e98bj96zp95c9t52"
       ],
       "measured_on": "linux"
     },
