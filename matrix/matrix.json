@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 83,
-  "issued_at": "2026-12-29T04:59:11Z",
+  "sequence": 84,
+  "issued_at": "2026-12-30T04:49:14Z",
   "agents": {
     "aider": [
       {
@@ -440,6 +440,33 @@
         "last": "0.4.0",
         "pre": "rc.1",
         "measured": "capture tests of each release in run 52225049479, 2026-12-28, on Windows x64",
+        "platforms": [
+          "windows"
+        ]
+      },
+      {
+        "first": "0.4.0",
+        "last": "0.4.0",
+        "pre": "rc.2",
+        "measured": "capture tests of each release in run 52679472481, 2026-12-30, on Linux x64",
+        "platforms": [
+          "linux"
+        ]
+      },
+      {
+        "first": "0.4.0",
+        "last": "0.4.0",
+        "pre": "rc.2",
+        "measured": "capture tests of each release in run 52679472481, 2026-12-30, on macOS arm64",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "first": "0.4.0",
+        "last": "0.4.0",
+        "pre": "rc.2",
+        "measured": "capture tests of each release in run 52679472481, 2026-12-30, on Windows x64",
         "platforms": [
           "windows"
         ]
@@ -1336,24 +1363,24 @@
       },
       {
         "first": "2.6.5",
-        "last": "2.6.7",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Windows x64",
+        "last": "2.7.0",
+        "measured": "capture tests of each release in run 52679472481, 2026-12-30, on Windows x64",
         "platforms": [
           "windows"
         ]
       },
       {
         "first": "2.6.5",
-        "last": "2.6.7",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on macOS arm64",
+        "last": "2.7.0",
+        "measured": "capture tests of each release in run 52679472481, 2026-12-30, on macOS arm64",
         "platforms": [
           "macos"
         ]
       },
       {
         "first": "2.6.5",
-        "last": "2.6.7",
-        "measured": "capture tests of each release in run 51247416849, 2026-12-23, on Linux x64",
+        "last": "2.7.0",
+        "measured": "capture tests of each release in run 52679472481, 2026-12-30, on Linux x64",
         "platforms": [
           "linux"
         ]
