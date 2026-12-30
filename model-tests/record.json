@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sequence": 185,
-  "issued_at": "2026-12-29T17:05:05Z",
+  "sequence": 186,
+  "issued_at": "2026-12-30T04:34:03Z",
   "results": [
     {
       "agent": "claude",
@@ -634,14 +634,15 @@
       "model": "gemini-nano-banana-3",
       "model_revision": "gemini-nano-banana-3-1",
       "pool": "none",
-      "result": "not_run",
-      "reason": "no_capacity",
+      "result": "pass",
+      "reason": null,
       "gateway_code": null,
-      "tested_at": "2026-12-29T17:03:20Z",
-      "run": 52569282895,
+      "tested_at": "2026-12-30T04:33:10Z",
+      "run": 52679472481,
       "request_ids": [
-        "req_01mb1c2c0geeb81133d0d6y7ys",
-        "req_01mb1c38cae0hr6rr8pxd8vnv8"
+        "req_01mb2khf22epgtakdd973exxw0",
+        "req_01mb2kj81mexytfhf3m70ggp9m",
+        "req_01mb2kjaj4eesvp7gdpah3gsyw"
       ],
       "measured_on": "linux"
     },
