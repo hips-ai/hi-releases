@@ -1,8 +1,63 @@
 {
   "format": 1,
-  "sequence": 189,
-  "issued_at": "2027-01-01T04:33:08Z",
+  "sequence": 190,
+  "issued_at": "2027-01-01T17:00:22Z",
   "results": [
+    {
+      "agent": "claude",
+      "agent_name": "Claude Code",
+      "agent_version": "2.1.358",
+      "model": "agent-venus-35ba3b-57b",
+      "model_revision": "agent-venus-35ba3b-57b-f9604f12",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2027-01-01T16:59:19Z",
+      "run": 53169488347,
+      "request_ids": [
+        "req_01mb931qbsea5t1b4yzpm4zmcd",
+        "req_01mb9320myeba84ng5j1bngtdy"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "codex",
+      "agent_name": "Codex",
+      "agent_version": "0.180.0",
+      "model": "agent-venus-35ba3b-57b",
+      "model_revision": "agent-venus-35ba3b-57b-f9604f12",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2027-01-01T16:59:24Z",
+      "run": 53169488347,
+      "request_ids": [
+        "req_01mb9323xbeewaeq1e3v28m12k",
+        "req_01mb93269xedj9yvh6v1ysp3v3"
+      ],
+      "measured_on": "linux"
+    },
+    {
+      "agent": "opencode",
+      "agent_name": "OpenCode",
+      "agent_version": "2.7.0",
+      "model": "agent-venus-35ba3b-57b",
+      "model_revision": "agent-venus-35ba3b-57b-f9604f12",
+      "pool": "certified",
+      "result": "pass",
+      "reason": null,
+      "gateway_code": null,
+      "tested_at": "2027-01-01T16:59:30Z",
+      "run": 53169488347,
+      "request_ids": [
+        "req_01mb932939eya8dkktdse1rv9d",
+        "req_01mb932934ecvtbrh2k84a9ap9",
+        "req_01mb932ceze0t98emgqx3hva2e"
+      ],
+      "measured_on": "linux"
+    },
     {
       "agent": "claude",
       "agent_name": "Claude Code",
